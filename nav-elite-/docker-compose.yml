@@ -1,0 +1,36 @@
+version: "3.8"
+
+services:
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: nav-elite-n8n
+    restart: unless-stopped
+    ports:
+      - "5678:5678"
+    environment:
+      # --- Acceso UI ---
+      - N8N_BASIC_AUTH_ACTIVE=true
+      - N8N_BASIC_AUTH_USER=admin
+      - N8N_BASIC_AUTH_PASSWORD=<TU_PASSWORD_N8N>
+      # --- Red ---
+      - N8N_HOST=0.0.0.0
+      - N8N_PORT=5678
+      - N8N_PROTOCOL=http
+      - WEBHOOK_URL=http://localhost:5678/
+      # --- Zona horaria ---
+      - GENERIC_TIMEZONE=Atlantic/Canary
+      # --- Groq: pega aquí tu primera clave ---
+      - GROQ_API_KEY=<TU_CLAVE_GROQ>
+      # --- Neo4j (solo para referencia en workflow) ---
+      - NEO4J_URI=http://host.docker.internal:7474
+      - NEO4J_DB=nav.eitedb
+      - NEO4J_AUTH=<TU_AUTH_NEO4J_BASE64>
+    volumes:
+      - nav_elite_n8n_data:/home/node/.n8n
+    extra_hosts:
+      # Permite que el contenedor acceda a servicios del host (Neo4j en 7474/7687)
+      - "host.docker.internal:host-gateway"
+
+volumes:
+  nav_elite_n8n_data:
+    name: nav-elite-n8n-data

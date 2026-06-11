@@ -1,0 +1,156 @@
+{
+  "sesion_id": "2e77b315",
+  "timestamp_inicio": "2026-06-01T15:32:34+00:00",
+  "timestamp_ultimo": "2026-06-01T15:41:46+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [
+    "CP1",
+    "CP2",
+    "CP3",
+    "CP4",
+    "CP5",
+    "CP6",
+    "CP7",
+    "CP8"
+  ],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>35 m</strong> de la ruta (zona Z_0030, 60 celdas, similitud 100%). La ruta está hacia el <strong>norte</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "✅ <strong>Reorientación completada.</strong> Estás de vuelta en la ruta. Continúa con la instrucción de tu tramo actual."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>68 m</strong> de la ruta (zona Z_0004, 33 celdas, similitud 66%). La ruta está hacia el <strong>sur</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "✅ <strong>Reorientación completada.</strong> Estás de vuelta en la ruta. Ahora continúas en el tramo 8 de 9."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>43 m</strong> de la ruta (zona Z_0007, 27 celdas, similitud 100%). La ruta está hacia el <strong>sur</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "✅ <strong>Reorientación completada.</strong> Estás de vuelta en la ruta. Ahora continúas en el tramo 9 de 9."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>16 m</strong> de la ruta (zona Z_0052, 26 celdas, similitud 100%). La ruta está hacia el <strong>oeste</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "✅ <strong>Reorientación completada.</strong> Estás de vuelta en la ruta. Continúa con la instrucción de tu tramo actual."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Has llegado a tu destino. ¡Enhorabuena!"
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    },
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP1",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP2",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP3",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP4",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP5",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP6",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP7",
+      "turno": 0
+    },
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP8",
+      "turno": 0
+    },
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    }
+  ]
+}

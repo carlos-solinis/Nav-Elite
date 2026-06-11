@@ -1,0 +1,26 @@
+{
+  "sesion_id": "5b3e73d1",
+  "timestamp_inicio": "2026-05-27T11:06:00+00:00",
+  "timestamp_ultimo": "2026-05-27T11:06:31+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "<strong>➊</strong> Desde donde estás verás la rotonda delante, el pabellón a tu izquierda, la vegetación junto a la autopista delante<br><br><strong>➋</strong> Cruza la calzada unos 20 metros: la rotonda empieza delante y va quedando a tu derecha; el pabellón empieza a tu izquierda y queda detrás; el parking del pabellón se mantiene detrás<br><br><strong>➌</strong> Habrás llegado cuando veas la rotonda a tu derecha, el pabellón detrás, el edificio de Ingeniería Industrial a tu izquierda"
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estas a <strong>14 m</strong> de la ruta (casilla C_0057_0015, similitud 77%). La ruta esta hacia el <strong>este</strong>. Aqui tienes una panoramica 360 de tu posicion actual:<br><br>TU ENTORNO:<br>• Norte: Un scooter aparcado junto a un vehículo blanco.<br>• Este: Varios vehículos aparcados en línea junto a una zona ajardinada.<br>• Sur: Múltiples vehículos aparcados en batería.<br>• Oeste: Un muro de color gris junto a un aparcamiento para personas con discapacidad.<br><br>PARA VOLVER A LA RUTA:<br>Gira hacia el este (14 m). Un vehículo blanco y un vehículo negro."
+    }
+  ],
+  "eventos": []
+}

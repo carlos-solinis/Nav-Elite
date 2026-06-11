@@ -1,0 +1,59 @@
+{
+  "sesion_id": "da1be6c9",
+  "timestamp_inicio": "2026-06-01T14:55:03+00:00",
+  "timestamp_ultimo": "2026-06-01T15:03:13+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [
+    "CP1"
+  ],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>76 m</strong> de la ruta (zona Z_0017, 11 celdas, similitud 100%). La ruta está hacia el <strong>entre el sur y el este</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>104 m</strong> de la ruta (zona Z_0031, 22 celdas, similitud 100%). La ruta está hacia el <strong>entre el este y el sur</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "✅ <strong>Reorientación completada.</strong> Estás de vuelta en la ruta. Ahora continúas en el tramo 2 de 9."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>63 m</strong> de la ruta (zona Z_0056, 64 celdas, similitud 100%). La ruta está hacia el <strong>norte</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP1",
+      "turno": 0
+    }
+  ]
+}

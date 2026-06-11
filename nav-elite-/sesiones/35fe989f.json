@@ -1,0 +1,15 @@
+{
+  "sesion_id": "35fe989f",
+  "timestamp_inicio": "2026-05-04T17:22:37+00:00",
+  "timestamp_ultimo": "2026-05-04T17:22:37+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": null,
+  "checkpoints_superados": [],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [],
+  "eventos": []
+}

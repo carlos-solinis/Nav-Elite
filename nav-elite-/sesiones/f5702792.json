@@ -1,0 +1,26 @@
+{
+  "sesion_id": "f5702792",
+  "timestamp_inicio": "2026-05-27T22:59:34+00:00",
+  "timestamp_ultimo": "2026-05-27T23:01:33+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>93 m</strong> de la ruta (zona Z_0054, 20 celdas, similitud 68%). La ruta está hacia el <strong>entre el este y el sur</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    }
+  ],
+  "eventos": []
+}

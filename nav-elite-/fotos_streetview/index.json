@@ -1,0 +1,4884 @@
+{
+  "total_celdas_transitables": 1835,
+  "celdas_sin_cobertura": [],
+  "errores_metadata": [],
+  "total_zonas": 80,
+  "total_fotos": 320,
+  "zonas": [
+    {
+      "zona_id": "Z_0001",
+      "pano_id": "0LXdVwDR84aFBV7advcLlA",
+      "pano_lat": 28.07037610390349,
+      "pano_lon": -15.45509163303523,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0140_0082",
+        "C_0140_0083",
+        "C_0140_0084",
+        "C_0141_0082",
+        "C_0141_0083",
+        "C_0141_0084",
+        "C_0141_0085",
+        "C_0141_0086",
+        "C_0141_0087",
+        "C_0142_0082",
+        "C_0142_0083",
+        "C_0142_0084",
+        "C_0142_0085",
+        "C_0142_0086",
+        "C_0142_0087",
+        "C_0143_0082",
+        "C_0143_0083",
+        "C_0143_0084",
+        "C_0143_0085",
+        "C_0143_0086",
+        "C_0143_0087",
+        "C_0144_0083",
+        "C_0144_0084",
+        "C_0144_0085",
+        "C_0144_0086",
+        "C_0144_0087"
+      ],
+      "n_celdas": 26,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0142_0084",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0001_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 73138
+        },
+        "E": {
+          "archivo": "Z_0001_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 74990
+        },
+        "S": {
+          "archivo": "Z_0001_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 70048
+        },
+        "W": {
+          "archivo": "Z_0001_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 74162
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0002",
+      "pano_id": "0qnuib8Bxj2HtW1JPEBOYA",
+      "pano_lat": 28.06827060361461,
+      "pano_lon": -15.45581898097189,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0049_0002",
+        "C_0050_0001",
+        "C_0050_0002",
+        "C_0051_0002",
+        "C_0051_0003",
+        "C_0052_0002",
+        "C_0052_0003",
+        "C_0053_0002",
+        "C_0053_0003",
+        "C_0053_0004"
+      ],
+      "n_celdas": 10,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 9,
+      "celda_centroide": "C_0051_0002",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0002_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 78406
+        },
+        "E": {
+          "archivo": "Z_0002_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 79806
+        },
+        "S": {
+          "archivo": "Z_0002_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 69450
+        },
+        "W": {
+          "archivo": "Z_0002_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 93314
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0003",
+      "pano_id": "3YU1Sj_9ipKJz3pCixJFUA",
+      "pano_lat": 28.0694895284506,
+      "pano_lon": -15.45481217346478,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0126_0035",
+        "C_0126_0036",
+        "C_0126_0037",
+        "C_0127_0035",
+        "C_0127_0036",
+        "C_0127_0037",
+        "C_0128_0035",
+        "C_0128_0036",
+        "C_0128_0037",
+        "C_0129_0036",
+        "C_0129_0037",
+        "C_0129_0038",
+        "C_0130_0035",
+        "C_0130_0036",
+        "C_0130_0037",
+        "C_0130_0038",
+        "C_0131_0035",
+        "C_0131_0036",
+        "C_0131_0037"
+      ],
+      "n_celdas": 19,
+      "n_celdas_ruta": 7,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0129_0036",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0003_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 52172
+        },
+        "E": {
+          "archivo": "Z_0003_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 66290
+        },
+        "S": {
+          "archivo": "Z_0003_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 88734
+        },
+        "W": {
+          "archivo": "Z_0003_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 71218
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0004",
+      "pano_id": "3wtpbS_uvGtzQoLHI7hHVg",
+      "pano_lat": 28.07073618270642,
+      "pano_lon": -15.45549044032125,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0129_0115",
+        "C_0130_0111",
+        "C_0130_0112",
+        "C_0130_0113",
+        "C_0130_0114",
+        "C_0130_0115",
+        "C_0131_0109",
+        "C_0131_0110",
+        "C_0131_0111",
+        "C_0131_0112",
+        "C_0131_0113",
+        "C_0131_0114",
+        "C_0131_0115",
+        "C_0132_0109",
+        "C_0132_0110",
+        "C_0132_0111",
+        "C_0132_0112",
+        "C_0132_0113",
+        "C_0132_0114",
+        "C_0133_0109",
+        "C_0133_0110",
+        "C_0133_0111",
+        "C_0133_0112",
+        "C_0133_0113",
+        "C_0133_0114",
+        "C_0134_0109",
+        "C_0134_0110",
+        "C_0134_0111",
+        "C_0134_0112",
+        "C_0134_0113",
+        "C_0135_0109",
+        "C_0135_0110",
+        "C_0135_0111"
+      ],
+      "n_celdas": 33,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 8,
+      "celda_centroide": "C_0132_0112",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0004_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 72955
+        },
+        "E": {
+          "archivo": "Z_0004_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 100808
+        },
+        "S": {
+          "archivo": "Z_0004_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 61837
+        },
+        "W": {
+          "archivo": "Z_0004_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 69297
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0005",
+      "pano_id": "4BypHCj8TIp7rMtjOKwlNQ",
+      "pano_lat": 28.06993955955235,
+      "pano_lon": -15.45496826311188,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0132_0059",
+        "C_0132_0060",
+        "C_0132_0061",
+        "C_0132_0062",
+        "C_0132_0063",
+        "C_0133_0059",
+        "C_0133_0060",
+        "C_0133_0061",
+        "C_0133_0062",
+        "C_0133_0063"
+      ],
+      "n_celdas": 10,
+      "n_celdas_ruta": 10,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0132_0061",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0005_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 80837
+        },
+        "E": {
+          "archivo": "Z_0005_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 73858
+        },
+        "S": {
+          "archivo": "Z_0005_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 94847
+        },
+        "W": {
+          "archivo": "Z_0005_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 114009
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0006",
+      "pano_id": "4qiNf8tyxG710aV_tqc_Gw",
+      "pano_lat": 28.07020728591225,
+      "pano_lon": -15.4550057210721,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0137_0077",
+        "C_0138_0077",
+        "C_0139_0077"
+      ],
+      "n_celdas": 3,
+      "n_celdas_ruta": 2,
+      "n_celdas_landmark": 3,
+      "celda_centroide": "C_0138_0077",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0006_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 79281
+        },
+        "E": {
+          "archivo": "Z_0006_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 84798
+        },
+        "S": {
+          "archivo": "Z_0006_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 105716
+        },
+        "W": {
+          "archivo": "Z_0006_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 108272
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0007",
+      "pano_id": "4u0AFl9u2KPhhNTt1e2Yug",
+      "pano_lat": 28.07063139911866,
+      "pano_lon": -15.45522295952086,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0142_0098",
+        "C_0142_0099",
+        "C_0142_0100",
+        "C_0142_0101",
+        "C_0142_0102",
+        "C_0142_0103",
+        "C_0143_0098",
+        "C_0143_0099",
+        "C_0143_0100",
+        "C_0143_0101",
+        "C_0143_0102",
+        "C_0143_0103",
+        "C_0144_0098",
+        "C_0144_0099",
+        "C_0144_0100",
+        "C_0144_0101",
+        "C_0144_0102",
+        "C_0145_0098",
+        "C_0145_0099",
+        "C_0145_0100",
+        "C_0145_0101",
+        "C_0145_0102",
+        "C_0146_0098",
+        "C_0146_0099",
+        "C_0146_0100",
+        "C_0146_0101",
+        "C_0146_0102"
+      ],
+      "n_celdas": 27,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 16,
+      "celda_centroide": "C_0144_0100",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0007_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 63140
+        },
+        "E": {
+          "archivo": "Z_0007_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 79501
+        },
+        "S": {
+          "archivo": "Z_0007_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 85617
+        },
+        "W": {
+          "archivo": "Z_0007_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 83294
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0008",
+      "pano_id": "6NfFwK-p4wlbiEQ3PyhyDg",
+      "pano_lat": 28.06901169112638,
+      "pano_lon": -15.45532916508352,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0091_0025",
+        "C_0091_0026",
+        "C_0092_0024",
+        "C_0092_0025",
+        "C_0092_0026",
+        "C_0093_0024",
+        "C_0093_0025",
+        "C_0093_0026",
+        "C_0093_0027",
+        "C_0094_0024",
+        "C_0094_0025",
+        "C_0094_0026",
+        "C_0094_0027",
+        "C_0095_0025",
+        "C_0095_0026",
+        "C_0095_0027",
+        "C_0096_0025",
+        "C_0096_0026"
+      ],
+      "n_celdas": 18,
+      "n_celdas_ruta": 9,
+      "n_celdas_landmark": 4,
+      "celda_centroide": "C_0093_0025",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0008_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 61680
+        },
+        "E": {
+          "archivo": "Z_0008_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 66874
+        },
+        "S": {
+          "archivo": "Z_0008_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 87089
+        },
+        "W": {
+          "archivo": "Z_0008_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 64109
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0009",
+      "pano_id": "7L-54tBOARIY7qijKtTBWw",
+      "pano_lat": 28.07008801407281,
+      "pano_lon": -15.45463990286579,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0150_0061",
+        "C_0150_0062",
+        "C_0151_0060",
+        "C_0151_0061",
+        "C_0151_0062",
+        "C_0151_0063",
+        "C_0152_0060",
+        "C_0152_0061",
+        "C_0152_0062",
+        "C_0152_0063",
+        "C_0152_0064",
+        "C_0153_0059",
+        "C_0153_0060",
+        "C_0153_0061",
+        "C_0153_0062",
+        "C_0153_0063",
+        "C_0153_0064",
+        "C_0154_0059",
+        "C_0154_0060",
+        "C_0154_0061",
+        "C_0154_0062",
+        "C_0154_0063",
+        "C_0155_0061",
+        "C_0155_0062"
+      ],
+      "n_celdas": 24,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0153_0061",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0009_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 83634
+        },
+        "E": {
+          "archivo": "Z_0009_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 68326
+        },
+        "S": {
+          "archivo": "Z_0009_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 83357
+        },
+        "W": {
+          "archivo": "Z_0009_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 65835
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0010",
+      "pano_id": "7Mk_6o1jZAA2JWYKR6_Z3w",
+      "pano_lat": 28.07065443754144,
+      "pano_lon": -15.45532567853623,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0135_0103",
+        "C_0135_0104",
+        "C_0135_0105",
+        "C_0136_0101",
+        "C_0136_0102",
+        "C_0136_0103",
+        "C_0136_0104"
+      ],
+      "n_celdas": 7,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 3,
+      "celda_centroide": "C_0136_0103",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0010_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 122812
+        },
+        "E": {
+          "archivo": "Z_0010_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 67109
+        },
+        "S": {
+          "archivo": "Z_0010_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 81640
+        },
+        "W": {
+          "archivo": "Z_0010_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 58262
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0011",
+      "pano_id": "7icrrkTGVJ9eShkh1UMpDg",
+      "pano_lat": 28.07010482646171,
+      "pano_lon": -15.45442668806406,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0160_0056",
+        "C_0160_0057",
+        "C_0160_0058",
+        "C_0161_0056",
+        "C_0161_0057",
+        "C_0161_0058",
+        "C_0162_0055",
+        "C_0162_0056",
+        "C_0162_0057",
+        "C_0162_0058",
+        "C_0163_0055",
+        "C_0163_0056",
+        "C_0163_0057"
+      ],
+      "n_celdas": 13,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0162_0057",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0011_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 82740
+        },
+        "E": {
+          "archivo": "Z_0011_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 70712
+        },
+        "S": {
+          "archivo": "Z_0011_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 81988
+        },
+        "W": {
+          "archivo": "Z_0011_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 58730
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0012",
+      "pano_id": "9N01TnWP_EpsdExMmMFEqA",
+      "pano_lat": 28.06842991223652,
+      "pano_lon": -15.45589899300669,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0050_0012",
+        "C_0051_0009",
+        "C_0051_0010",
+        "C_0051_0011",
+        "C_0051_0012",
+        "C_0052_0007",
+        "C_0052_0008",
+        "C_0052_0009",
+        "C_0052_0010",
+        "C_0052_0011",
+        "C_0052_0012",
+        "C_0052_0013",
+        "C_0053_0005",
+        "C_0053_0006",
+        "C_0053_0007",
+        "C_0053_0008",
+        "C_0053_0009",
+        "C_0053_0010",
+        "C_0053_0011",
+        "C_0053_0012",
+        "C_0053_0013",
+        "C_0054_0005",
+        "C_0054_0006",
+        "C_0054_0007",
+        "C_0054_0008",
+        "C_0054_0009",
+        "C_0054_0010",
+        "C_0054_0011",
+        "C_0054_0012",
+        "C_0054_0013",
+        "C_0054_0014",
+        "C_0055_0006",
+        "C_0055_0007",
+        "C_0055_0008",
+        "C_0055_0009",
+        "C_0055_0010",
+        "C_0055_0011",
+        "C_0055_0012",
+        "C_0056_0006",
+        "C_0056_0007",
+        "C_0056_0008",
+        "C_0056_0009",
+        "C_0056_0010",
+        "C_0057_0007",
+        "C_0057_0008"
+      ],
+      "n_celdas": 45,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 45,
+      "celda_centroide": "C_0054_0009",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0012_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 66190
+        },
+        "E": {
+          "archivo": "Z_0012_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 103048
+        },
+        "S": {
+          "archivo": "Z_0012_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 77996
+        },
+        "W": {
+          "archivo": "Z_0012_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 65964
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0013",
+      "pano_id": "A6Vlc5dcTniQIlVXuKANrA",
+      "pano_lat": 28.07009861325512,
+      "pano_lon": -15.45506338310302,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0132_0069",
+        "C_0132_0070",
+        "C_0132_0071",
+        "C_0132_0072",
+        "C_0132_0073",
+        "C_0133_0069",
+        "C_0133_0070",
+        "C_0133_0071",
+        "C_0133_0072",
+        "C_0133_0073"
+      ],
+      "n_celdas": 10,
+      "n_celdas_ruta": 10,
+      "n_celdas_landmark": 2,
+      "celda_centroide": "C_0132_0071",
+      "es_ruta": 1,
+      "es_checkpoint": 5,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0013_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 97063
+        },
+        "E": {
+          "archivo": "Z_0013_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 92054
+        },
+        "S": {
+          "archivo": "Z_0013_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 95152
+        },
+        "W": {
+          "archivo": "Z_0013_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 86619
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0014",
+      "pano_id": "B2CEcY_k5SGF2zFbaeWWxw",
+      "pano_lat": 28.06919434049834,
+      "pano_lon": -15.45629887493474,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0056_0054",
+        "C_0056_0055",
+        "C_0056_0056",
+        "C_0056_0057",
+        "C_0056_0058",
+        "C_0057_0054",
+        "C_0057_0055",
+        "C_0057_0056",
+        "C_0057_0057",
+        "C_0057_0058",
+        "C_0058_0054",
+        "C_0058_0055",
+        "C_0058_0056",
+        "C_0058_0057",
+        "C_0058_0058",
+        "C_0059_0054",
+        "C_0059_0055",
+        "C_0059_0056",
+        "C_0059_0057",
+        "C_0059_0058",
+        "C_0060_0054",
+        "C_0060_0055",
+        "C_0060_0056",
+        "C_0060_0057",
+        "C_0060_0058",
+        "C_0060_0059",
+        "C_0061_0054"
+      ],
+      "n_celdas": 27,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0058_0056",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0014_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 50217
+        },
+        "E": {
+          "archivo": "Z_0014_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 44965
+        },
+        "S": {
+          "archivo": "Z_0014_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 46824
+        },
+        "W": {
+          "archivo": "Z_0014_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 57141
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0015",
+      "pano_id": "BNFN4dmoDuGcXE-uYrhOYg",
+      "pano_lat": 28.07022645753177,
+      "pano_lon": -15.45493277192551,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0142_0075",
+        "C_0143_0072",
+        "C_0143_0073",
+        "C_0143_0074",
+        "C_0143_0075",
+        "C_0143_0076",
+        "C_0144_0071",
+        "C_0144_0072",
+        "C_0144_0073",
+        "C_0144_0074",
+        "C_0144_0075",
+        "C_0144_0076",
+        "C_0145_0072",
+        "C_0145_0073",
+        "C_0145_0074",
+        "C_0145_0075",
+        "C_0145_0076",
+        "C_0146_0072"
+      ],
+      "n_celdas": 18,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 2,
+      "celda_centroide": "C_0144_0074",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0015_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 72579
+        },
+        "E": {
+          "archivo": "Z_0015_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 71518
+        },
+        "S": {
+          "archivo": "Z_0015_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 73332
+        },
+        "W": {
+          "archivo": "Z_0015_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 75093
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0016",
+      "pano_id": "CAoSF0NJSE0wb2dLRUlDQWdJRHFvOEtrc2dF",
+      "pano_lat": 28.06951360988408,
+      "pano_lon": -15.45664887295055,
+      "date": "2019-02",
+      "copyright": "© Cristian Castellano Mendoza",
+      "celdas": [
+        "C_0050_0079",
+        "C_0050_0080",
+        "C_0051_0078",
+        "C_0051_0079",
+        "C_0052_0078"
+      ],
+      "n_celdas": 5,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0051_0079",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0016_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 65829
+        },
+        "E": {
+          "archivo": "Z_0016_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 87509
+        },
+        "S": {
+          "archivo": "Z_0016_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 101374
+        },
+        "W": {
+          "archivo": "Z_0016_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 79988
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0017",
+      "pano_id": "CJyp1_4i33KuUifjK19IxQ",
+      "pano_lat": 28.07083009147307,
+      "pano_lon": -15.45549008272633,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0132_0115",
+        "C_0133_0115",
+        "C_0133_0116",
+        "C_0134_0114",
+        "C_0134_0115",
+        "C_0134_0116",
+        "C_0135_0114",
+        "C_0135_0115",
+        "C_0135_0116",
+        "C_0136_0115",
+        "C_0136_0116"
+      ],
+      "n_celdas": 11,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 2,
+      "celda_centroide": "C_0134_0115",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0017_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 95933
+        },
+        "E": {
+          "archivo": "Z_0017_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 93484
+        },
+        "S": {
+          "archivo": "Z_0017_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 63765
+        },
+        "W": {
+          "archivo": "Z_0017_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 76007
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0018",
+      "pano_id": "Cb_q5srGVmpWUshFcWxOYw",
+      "pano_lat": 28.06926405853745,
+      "pano_lon": -15.45636815928806,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0055_0062",
+        "C_0056_0059",
+        "C_0056_0060",
+        "C_0056_0061",
+        "C_0056_0062",
+        "C_0056_0063",
+        "C_0057_0059",
+        "C_0057_0060",
+        "C_0057_0061",
+        "C_0057_0062",
+        "C_0057_0063",
+        "C_0058_0059",
+        "C_0058_0060",
+        "C_0058_0061",
+        "C_0058_0062",
+        "C_0058_0063",
+        "C_0059_0059",
+        "C_0059_0060",
+        "C_0059_0061",
+        "C_0059_0062",
+        "C_0059_0063",
+        "C_0060_0060",
+        "C_0060_0061"
+      ],
+      "n_celdas": 23,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0058_0061",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0018_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 43990
+        },
+        "E": {
+          "archivo": "Z_0018_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 39292
+        },
+        "S": {
+          "archivo": "Z_0018_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 47850
+        },
+        "W": {
+          "archivo": "Z_0018_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 54738
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0019",
+      "pano_id": "F7qZEL7N5P6DT6uavDq7PQ",
+      "pano_lat": 28.07064657883335,
+      "pano_lon": -15.45543054318112,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0130_0104",
+        "C_0131_0104",
+        "C_0131_0105",
+        "C_0131_0106",
+        "C_0131_0107",
+        "C_0131_0108",
+        "C_0132_0104",
+        "C_0132_0105",
+        "C_0132_0106",
+        "C_0132_0107",
+        "C_0132_0108",
+        "C_0133_0104",
+        "C_0133_0105",
+        "C_0133_0106",
+        "C_0133_0107",
+        "C_0133_0108",
+        "C_0134_0104",
+        "C_0134_0105",
+        "C_0134_0106",
+        "C_0134_0107",
+        "C_0134_0108",
+        "C_0135_0106",
+        "C_0135_0107",
+        "C_0135_0108"
+      ],
+      "n_celdas": 24,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 7,
+      "celda_centroide": "C_0133_0106",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0019_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 84171
+        },
+        "E": {
+          "archivo": "Z_0019_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 93641
+        },
+        "S": {
+          "archivo": "Z_0019_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 69204
+        },
+        "W": {
+          "archivo": "Z_0019_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 66746
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0020",
+      "pano_id": "Gf9Y45AtPN1jGDpttwLIEw",
+      "pano_lat": 28.07009600123448,
+      "pano_lon": -15.45452860202471,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0154_0058",
+        "C_0155_0058",
+        "C_0155_0059",
+        "C_0155_0060",
+        "C_0156_0058",
+        "C_0156_0059",
+        "C_0156_0060",
+        "C_0156_0061",
+        "C_0157_0057",
+        "C_0157_0058",
+        "C_0157_0059",
+        "C_0157_0060",
+        "C_0158_0057",
+        "C_0158_0058",
+        "C_0158_0059",
+        "C_0158_0060",
+        "C_0159_0057",
+        "C_0159_0058",
+        "C_0159_0059",
+        "C_0160_0059"
+      ],
+      "n_celdas": 20,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0157_0059",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0020_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 85533
+        },
+        "E": {
+          "archivo": "Z_0020_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 68087
+        },
+        "S": {
+          "archivo": "Z_0020_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 80574
+        },
+        "W": {
+          "archivo": "Z_0020_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 61992
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0021",
+      "pano_id": "Gmek78u7HCs9md1fNPUpaQ",
+      "pano_lat": 28.06915920550188,
+      "pano_lon": -15.45517057195241,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0102_0027",
+        "C_0102_0028",
+        "C_0102_0029",
+        "C_0103_0027",
+        "C_0103_0028",
+        "C_0103_0029",
+        "C_0104_0027",
+        "C_0104_0028",
+        "C_0104_0029",
+        "C_0104_0030",
+        "C_0105_0028",
+        "C_0105_0029",
+        "C_0105_0030",
+        "C_0106_0028",
+        "C_0106_0029",
+        "C_0106_0030"
+      ],
+      "n_celdas": 16,
+      "n_celdas_ruta": 10,
+      "n_celdas_landmark": 1,
+      "celda_centroide": "C_0104_0028",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0021_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 58193
+        },
+        "E": {
+          "archivo": "Z_0021_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 65444
+        },
+        "S": {
+          "archivo": "Z_0021_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 84589
+        },
+        "W": {
+          "archivo": "Z_0021_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 65187
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0022",
+      "pano_id": "H5klty0As2BlBVLRao0U2A",
+      "pano_lat": 28.06872394662956,
+      "pano_lon": -15.45579073092148,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0062_0018",
+        "C_0062_0019",
+        "C_0063_0018",
+        "C_0063_0019",
+        "C_0063_0020",
+        "C_0063_0021",
+        "C_0063_0022",
+        "C_0064_0018",
+        "C_0064_0019",
+        "C_0064_0020",
+        "C_0064_0021",
+        "C_0064_0022",
+        "C_0065_0018",
+        "C_0065_0019",
+        "C_0065_0020",
+        "C_0065_0021",
+        "C_0065_0022",
+        "C_0065_0023",
+        "C_0066_0018",
+        "C_0066_0019",
+        "C_0066_0020",
+        "C_0066_0021",
+        "C_0066_0022",
+        "C_0066_0023",
+        "C_0067_0018",
+        "C_0067_0019",
+        "C_0067_0020",
+        "C_0067_0021",
+        "C_0067_0022",
+        "C_0067_0023",
+        "C_0068_0019",
+        "C_0068_0020",
+        "C_0068_0021",
+        "C_0068_0022",
+        "C_0068_0023",
+        "C_0068_0024",
+        "C_0069_0022",
+        "C_0069_0023",
+        "C_0069_0024"
+      ],
+      "n_celdas": 39,
+      "n_celdas_ruta": 29,
+      "n_celdas_landmark": 2,
+      "celda_centroide": "C_0066_0021",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0022_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 68261
+        },
+        "E": {
+          "archivo": "Z_0022_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 60212
+        },
+        "S": {
+          "archivo": "Z_0022_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 52446
+        },
+        "W": {
+          "archivo": "Z_0022_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 42634
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0023",
+      "pano_id": "HN9ZZaGCi0lAnh-Fv_zwgA",
+      "pano_lat": 28.07033600865462,
+      "pano_lon": -15.45521258928421,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0132_0084",
+        "C_0132_0085",
+        "C_0132_0086",
+        "C_0132_0087",
+        "C_0132_0088",
+        "C_0133_0084",
+        "C_0133_0085",
+        "C_0133_0086",
+        "C_0133_0087",
+        "C_0133_0088",
+        "C_0134_0084",
+        "C_0134_0085",
+        "C_0134_0086",
+        "C_0134_0087",
+        "C_0134_0088",
+        "C_0135_0084",
+        "C_0135_0085",
+        "C_0135_0086",
+        "C_0135_0087",
+        "C_0135_0088",
+        "C_0136_0084",
+        "C_0136_0085",
+        "C_0136_0086",
+        "C_0136_0087",
+        "C_0136_0088"
+      ],
+      "n_celdas": 25,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0134_0086",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0023_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 78753
+        },
+        "E": {
+          "archivo": "Z_0023_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 82520
+        },
+        "S": {
+          "archivo": "Z_0023_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 95301
+        },
+        "W": {
+          "archivo": "Z_0023_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 104754
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0024",
+      "pano_id": "Ie-CNMZzCuGqbEJEUVpC0w",
+      "pano_lat": 28.06872873126655,
+      "pano_lon": -15.45568836922663,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0068_0018",
+        "C_0069_0017",
+        "C_0069_0018",
+        "C_0069_0019",
+        "C_0069_0020",
+        "C_0069_0021",
+        "C_0070_0016",
+        "C_0070_0017",
+        "C_0070_0018",
+        "C_0070_0019",
+        "C_0070_0020",
+        "C_0070_0021",
+        "C_0070_0022",
+        "C_0070_0023",
+        "C_0071_0015",
+        "C_0071_0018",
+        "C_0071_0019",
+        "C_0071_0020",
+        "C_0071_0021",
+        "C_0071_0022",
+        "C_0071_0023",
+        "C_0072_0018",
+        "C_0072_0019",
+        "C_0072_0020",
+        "C_0072_0021",
+        "C_0072_0022",
+        "C_0072_0023",
+        "C_0073_0018",
+        "C_0073_0019",
+        "C_0073_0020",
+        "C_0073_0021"
+      ],
+      "n_celdas": 31,
+      "n_celdas_ruta": 19,
+      "n_celdas_landmark": 23,
+      "celda_centroide": "C_0071_0020",
+      "es_ruta": 1,
+      "es_checkpoint": 1,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0024_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 69751
+        },
+        "E": {
+          "archivo": "Z_0024_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 53595
+        },
+        "S": {
+          "archivo": "Z_0024_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 109188
+        },
+        "W": {
+          "archivo": "Z_0024_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 54398
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0025",
+      "pano_id": "IhHYEJZ9eKKRK92ehJS_uA",
+      "pano_lat": 28.07049247722082,
+      "pano_lon": -15.45532111920528,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0131_0094",
+        "C_0131_0095",
+        "C_0131_0096",
+        "C_0131_0097",
+        "C_0131_0098",
+        "C_0132_0094",
+        "C_0132_0095",
+        "C_0132_0096",
+        "C_0132_0097",
+        "C_0132_0098",
+        "C_0133_0094",
+        "C_0133_0095",
+        "C_0133_0096",
+        "C_0133_0097",
+        "C_0133_0098",
+        "C_0134_0094",
+        "C_0134_0095",
+        "C_0134_0096",
+        "C_0134_0097",
+        "C_0134_0098",
+        "C_0135_0094",
+        "C_0135_0095",
+        "C_0135_0096",
+        "C_0135_0097",
+        "C_0135_0098",
+        "C_0136_0094",
+        "C_0136_0095",
+        "C_0136_0096",
+        "C_0136_0097",
+        "C_0136_0098"
+      ],
+      "n_celdas": 30,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0133_0096",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0025_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 81185
+        },
+        "E": {
+          "archivo": "Z_0025_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 85361
+        },
+        "S": {
+          "archivo": "Z_0025_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 81403
+        },
+        "W": {
+          "archivo": "Z_0025_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 73972
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0026",
+      "pano_id": "J_RQUPghqMg0XZuLgqSeOQ",
+      "pano_lat": 28.06848775400204,
+      "pano_lon": -15.45563785889286,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0063_0008",
+        "C_0064_0007",
+        "C_0064_0008",
+        "C_0064_0009",
+        "C_0065_0007",
+        "C_0065_0008",
+        "C_0065_0009",
+        "C_0066_0007",
+        "C_0066_0008",
+        "C_0066_0009",
+        "C_0066_0010",
+        "C_0067_0008",
+        "C_0067_0009",
+        "C_0067_0010"
+      ],
+      "n_celdas": 14,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 11,
+      "celda_centroide": "C_0065_0008",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0026_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 107525
+        },
+        "E": {
+          "archivo": "Z_0026_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 73384
+        },
+        "S": {
+          "archivo": "Z_0026_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 70787
+        },
+        "W": {
+          "archivo": "Z_0026_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 104753
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0027",
+      "pano_id": "Kfl22KFsMSTLMcytD36kvQ",
+      "pano_lat": 28.06856708286851,
+      "pano_lon": -15.45577893026887,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0060_0014",
+        "C_0060_0015",
+        "C_0060_0016",
+        "C_0061_0012",
+        "C_0061_0013",
+        "C_0061_0014",
+        "C_0061_0015",
+        "C_0061_0016",
+        "C_0062_0009",
+        "C_0062_0010",
+        "C_0062_0011",
+        "C_0062_0012",
+        "C_0062_0013",
+        "C_0062_0014",
+        "C_0062_0015",
+        "C_0062_0016",
+        "C_0063_0009",
+        "C_0063_0010",
+        "C_0063_0011",
+        "C_0063_0012",
+        "C_0063_0013",
+        "C_0063_0014",
+        "C_0063_0015",
+        "C_0063_0016",
+        "C_0063_0017",
+        "C_0064_0010",
+        "C_0064_0011",
+        "C_0064_0012",
+        "C_0064_0013",
+        "C_0064_0014",
+        "C_0065_0010",
+        "C_0065_0011",
+        "C_0065_0012"
+      ],
+      "n_celdas": 33,
+      "n_celdas_ruta": 3,
+      "n_celdas_landmark": 29,
+      "celda_centroide": "C_0063_0013",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0027_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 56226
+        },
+        "E": {
+          "archivo": "Z_0027_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 83121
+        },
+        "S": {
+          "archivo": "Z_0027_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 74872
+        },
+        "W": {
+          "archivo": "Z_0027_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 57321
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0028",
+      "pano_id": "LHMiftsXc-C559OpHaTafQ",
+      "pano_lat": 28.06877649254687,
+      "pano_lon": -15.45560227817099,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0073_0022",
+        "C_0073_0023",
+        "C_0074_0018",
+        "C_0074_0019",
+        "C_0074_0020",
+        "C_0074_0021",
+        "C_0074_0022",
+        "C_0075_0018",
+        "C_0075_0019",
+        "C_0075_0020",
+        "C_0075_0021",
+        "C_0075_0022",
+        "C_0076_0019",
+        "C_0076_0020",
+        "C_0076_0021",
+        "C_0076_0022",
+        "C_0077_0019",
+        "C_0077_0020",
+        "C_0077_0021",
+        "C_0077_0022",
+        "C_0078_0019"
+      ],
+      "n_celdas": 21,
+      "n_celdas_ruta": 13,
+      "n_celdas_landmark": 1,
+      "celda_centroide": "C_0075_0020",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0028_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 63256
+        },
+        "E": {
+          "archivo": "Z_0028_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 59240
+        },
+        "S": {
+          "archivo": "Z_0028_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 78874
+        },
+        "W": {
+          "archivo": "Z_0028_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 69118
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0029",
+      "pano_id": "LYtYKHgW_pAm_FH05rhmEQ",
+      "pano_lat": 28.07017782246953,
+      "pano_lon": -15.4551106749225,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0128_0077",
+        "C_0128_0078",
+        "C_0129_0076",
+        "C_0129_0077",
+        "C_0129_0078",
+        "C_0130_0076",
+        "C_0130_0077",
+        "C_0130_0078",
+        "C_0131_0076",
+        "C_0131_0077",
+        "C_0131_0078",
+        "C_0132_0074",
+        "C_0132_0075",
+        "C_0132_0076",
+        "C_0132_0077",
+        "C_0132_0078",
+        "C_0133_0074",
+        "C_0133_0075",
+        "C_0133_0076",
+        "C_0133_0077",
+        "C_0133_0078",
+        "C_0134_0077",
+        "C_0134_0078",
+        "C_0135_0077",
+        "C_0135_0078",
+        "C_0136_0077",
+        "C_0136_0078",
+        "C_0137_0078"
+      ],
+      "n_celdas": 28,
+      "n_celdas_ruta": 17,
+      "n_celdas_landmark": 24,
+      "celda_centroide": "C_0132_0077",
+      "es_ruta": 1,
+      "es_checkpoint": 6,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0029_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 85704
+        },
+        "E": {
+          "archivo": "Z_0029_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 92499
+        },
+        "S": {
+          "archivo": "Z_0029_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 79533
+        },
+        "W": {
+          "archivo": "Z_0029_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 86429
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0030",
+      "pano_id": "MJ_HT9nIGn8GU4_UdalmJQ",
+      "pano_lat": 28.06835702605145,
+      "pano_lon": -15.45596273446411,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0044_0009",
+        "C_0044_0010",
+        "C_0045_0006",
+        "C_0045_0007",
+        "C_0045_0008",
+        "C_0045_0009",
+        "C_0045_0010",
+        "C_0046_0004",
+        "C_0046_0005",
+        "C_0046_0006",
+        "C_0046_0007",
+        "C_0046_0008",
+        "C_0046_0009",
+        "C_0046_0010",
+        "C_0046_0011",
+        "C_0047_0003",
+        "C_0047_0004",
+        "C_0047_0005",
+        "C_0047_0006",
+        "C_0047_0007",
+        "C_0047_0008",
+        "C_0047_0009",
+        "C_0047_0010",
+        "C_0047_0011",
+        "C_0048_0003",
+        "C_0048_0004",
+        "C_0048_0005",
+        "C_0048_0006",
+        "C_0048_0007",
+        "C_0048_0008",
+        "C_0048_0009",
+        "C_0048_0010",
+        "C_0048_0011",
+        "C_0049_0003",
+        "C_0049_0004",
+        "C_0049_0005",
+        "C_0049_0006",
+        "C_0049_0007",
+        "C_0049_0008",
+        "C_0049_0009",
+        "C_0049_0010",
+        "C_0049_0011",
+        "C_0049_0012",
+        "C_0050_0003",
+        "C_0050_0004",
+        "C_0050_0005",
+        "C_0050_0006",
+        "C_0050_0007",
+        "C_0050_0008",
+        "C_0050_0009",
+        "C_0050_0010",
+        "C_0050_0011",
+        "C_0051_0004",
+        "C_0051_0005",
+        "C_0051_0006",
+        "C_0051_0007",
+        "C_0051_0008",
+        "C_0052_0004",
+        "C_0052_0005",
+        "C_0052_0006"
+      ],
+      "n_celdas": 60,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 60,
+      "celda_centroide": "C_0048_0007",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0030_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 66967
+        },
+        "E": {
+          "archivo": "Z_0030_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 79611
+        },
+        "S": {
+          "archivo": "Z_0030_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 73004
+        },
+        "W": {
+          "archivo": "Z_0030_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 68388
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0031",
+      "pano_id": "MOGqQb4pnEfoo_-QcwaE9Q",
+      "pano_lat": 28.06940139984101,
+      "pano_lon": -15.4565044930962,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0052_0072",
+        "C_0053_0070",
+        "C_0053_0071",
+        "C_0053_0072",
+        "C_0053_0073",
+        "C_0054_0069",
+        "C_0054_0070",
+        "C_0054_0071",
+        "C_0054_0072",
+        "C_0054_0073",
+        "C_0055_0069",
+        "C_0055_0070",
+        "C_0055_0071",
+        "C_0055_0072",
+        "C_0055_0073",
+        "C_0056_0069",
+        "C_0056_0070",
+        "C_0056_0071",
+        "C_0056_0072",
+        "C_0056_0073",
+        "C_0057_0069",
+        "C_0057_0070"
+      ],
+      "n_celdas": 22,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0055_0071",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0031_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 48447
+        },
+        "E": {
+          "archivo": "Z_0031_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 37243
+        },
+        "S": {
+          "archivo": "Z_0031_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 45653
+        },
+        "W": {
+          "archivo": "Z_0031_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 64931
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0032",
+      "pano_id": "MU4Jj4GrRbgJ4QOTD9gO7Q",
+      "pano_lat": 28.06841713222077,
+      "pano_lon": -15.45570008047426,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0059_0005",
+        "C_0059_0006",
+        "C_0060_0005",
+        "C_0060_0006",
+        "C_0060_0007",
+        "C_0061_0006",
+        "C_0061_0007",
+        "C_0062_0006",
+        "C_0062_0007",
+        "C_0062_0008",
+        "C_0063_0007"
+      ],
+      "n_celdas": 11,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 11,
+      "celda_centroide": "C_0061_0006",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0032_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 92422
+        },
+        "E": {
+          "archivo": "Z_0032_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 75786
+        },
+        "S": {
+          "archivo": "Z_0032_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 69418
+        },
+        "W": {
+          "archivo": "Z_0032_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 116700
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0033",
+      "pano_id": "MzPKdLhkqDkhkVbvuHeQ_g",
+      "pano_lat": 28.06883890071311,
+      "pano_lon": -15.45552816659026,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0078_0020",
+        "C_0078_0021",
+        "C_0078_0022",
+        "C_0078_0023",
+        "C_0079_0019",
+        "C_0079_0020",
+        "C_0079_0021",
+        "C_0079_0022",
+        "C_0079_0023",
+        "C_0080_0020",
+        "C_0080_0021",
+        "C_0080_0022",
+        "C_0080_0023",
+        "C_0081_0020",
+        "C_0081_0021",
+        "C_0081_0022",
+        "C_0081_0023",
+        "C_0082_0020",
+        "C_0082_0021",
+        "C_0082_0022",
+        "C_0082_0023"
+      ],
+      "n_celdas": 21,
+      "n_celdas_ruta": 12,
+      "n_celdas_landmark": 5,
+      "celda_centroide": "C_0080_0021",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0033_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 55145
+        },
+        "E": {
+          "archivo": "Z_0033_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 55844
+        },
+        "S": {
+          "archivo": "Z_0033_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 59138
+        },
+        "W": {
+          "archivo": "Z_0033_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 66146
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0034",
+      "pano_id": "N6n3dMLq7EBwwfDTJMBvuQ",
+      "pano_lat": 28.0683435759151,
+      "pano_lon": -15.45575979890952,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0054_0003",
+        "C_0054_0004",
+        "C_0055_0003",
+        "C_0055_0004",
+        "C_0055_0005",
+        "C_0056_0003",
+        "C_0056_0004",
+        "C_0056_0005",
+        "C_0057_0004",
+        "C_0057_0005",
+        "C_0057_0006",
+        "C_0058_0004",
+        "C_0058_0005",
+        "C_0058_0006"
+      ],
+      "n_celdas": 14,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 14,
+      "celda_centroide": "C_0056_0004",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0034_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 119165
+        },
+        "E": {
+          "archivo": "Z_0034_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 75252
+        },
+        "S": {
+          "archivo": "Z_0034_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 72101
+        },
+        "W": {
+          "archivo": "Z_0034_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 114682
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0035",
+      "pano_id": "NBFLwYcLZZfxYO3FUY60oQ",
+      "pano_lat": 28.06850900758963,
+      "pano_lon": -15.45582970884034,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0055_0013",
+        "C_0055_0014",
+        "C_0056_0011",
+        "C_0056_0012",
+        "C_0056_0013",
+        "C_0056_0014",
+        "C_0057_0009",
+        "C_0057_0010",
+        "C_0057_0011",
+        "C_0057_0012",
+        "C_0057_0013",
+        "C_0057_0014",
+        "C_0057_0015",
+        "C_0058_0007",
+        "C_0058_0008",
+        "C_0058_0009",
+        "C_0058_0010",
+        "C_0058_0011",
+        "C_0058_0012",
+        "C_0058_0013",
+        "C_0058_0014",
+        "C_0058_0015",
+        "C_0059_0007",
+        "C_0059_0008",
+        "C_0059_0009",
+        "C_0059_0010",
+        "C_0059_0011",
+        "C_0059_0012",
+        "C_0059_0013",
+        "C_0059_0014",
+        "C_0059_0015",
+        "C_0060_0008",
+        "C_0060_0009",
+        "C_0060_0010",
+        "C_0060_0011",
+        "C_0060_0012",
+        "C_0060_0013",
+        "C_0061_0008",
+        "C_0061_0009",
+        "C_0061_0010",
+        "C_0061_0011"
+      ],
+      "n_celdas": 41,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 41,
+      "celda_centroide": "C_0058_0011",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0035_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 63263
+        },
+        "E": {
+          "archivo": "Z_0035_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 76922
+        },
+        "S": {
+          "archivo": "Z_0035_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 78806
+        },
+        "W": {
+          "archivo": "Z_0035_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 66634
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0036",
+      "pano_id": "NTquQkeQzN1mBsWp_kI8Tw",
+      "pano_lat": 28.0688438704394,
+      "pano_lon": -15.45594530166488,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0061_0029",
+        "C_0061_0030",
+        "C_0061_0032",
+        "C_0062_0028",
+        "C_0062_0029",
+        "C_0062_0030",
+        "C_0062_0031",
+        "C_0062_0032",
+        "C_0063_0028",
+        "C_0063_0029",
+        "C_0063_0030",
+        "C_0063_0031",
+        "C_0063_0032",
+        "C_0063_0033",
+        "C_0064_0029",
+        "C_0064_0030",
+        "C_0064_0031",
+        "C_0064_0032",
+        "C_0064_0033",
+        "C_0065_0029",
+        "C_0065_0030",
+        "C_0065_0031",
+        "C_0065_0032",
+        "C_0065_0033",
+        "C_0066_0029",
+        "C_0066_0030",
+        "C_0066_0031"
+      ],
+      "n_celdas": 27,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 1,
+      "celda_centroide": "C_0063_0031",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0036_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 59419
+        },
+        "E": {
+          "archivo": "Z_0036_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 56496
+        },
+        "S": {
+          "archivo": "Z_0036_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 45681
+        },
+        "W": {
+          "archivo": "Z_0036_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 51774
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0037",
+      "pano_id": "NuGJLmwpW4XU3mB7qA-uLQ",
+      "pano_lat": 28.06891283514118,
+      "pano_lon": -15.45601887702941,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0059_0036",
+        "C_0059_0037",
+        "C_0060_0034",
+        "C_0060_0035",
+        "C_0060_0036",
+        "C_0060_0037",
+        "C_0061_0033",
+        "C_0061_0034",
+        "C_0061_0035",
+        "C_0061_0036",
+        "C_0061_0037",
+        "C_0061_0038",
+        "C_0062_0033",
+        "C_0062_0034",
+        "C_0062_0035",
+        "C_0062_0036",
+        "C_0062_0037",
+        "C_0062_0038",
+        "C_0063_0034",
+        "C_0063_0035",
+        "C_0063_0036",
+        "C_0063_0037",
+        "C_0063_0038",
+        "C_0064_0034",
+        "C_0064_0035",
+        "C_0064_0036",
+        "C_0064_0037",
+        "C_0064_0038",
+        "C_0065_0034"
+      ],
+      "n_celdas": 29,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 2,
+      "celda_centroide": "C_0062_0036",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0037_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 57415
+        },
+        "E": {
+          "archivo": "Z_0037_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 53711
+        },
+        "S": {
+          "archivo": "Z_0037_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 45093
+        },
+        "W": {
+          "archivo": "Z_0037_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 54382
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0038",
+      "pano_id": "NxAYEQtTirIIRGVgHyH_rA",
+      "pano_lat": 28.06855501208697,
+      "pano_lon": -15.45556777024165,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0068_0010",
+        "C_0069_0010",
+        "C_0069_0011",
+        "C_0070_0010",
+        "C_0070_0011",
+        "C_0071_0010",
+        "C_0071_0011",
+        "C_0071_0012"
+      ],
+      "n_celdas": 8,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0070_0011",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0038_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 87585
+        },
+        "E": {
+          "archivo": "Z_0038_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 71784
+        },
+        "S": {
+          "archivo": "Z_0038_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 68320
+        },
+        "W": {
+          "archivo": "Z_0038_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 80138
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0039",
+      "pano_id": "O3GW96kyrXRzQt0bMeW7pg",
+      "pano_lat": 28.06912234345848,
+      "pano_lon": -15.45622744503035,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0057_0049",
+        "C_0057_0050",
+        "C_0057_0051",
+        "C_0057_0052",
+        "C_0057_0053",
+        "C_0058_0048",
+        "C_0058_0049",
+        "C_0058_0050",
+        "C_0058_0051",
+        "C_0058_0052",
+        "C_0058_0053",
+        "C_0059_0049",
+        "C_0059_0050",
+        "C_0059_0051",
+        "C_0059_0052",
+        "C_0059_0053",
+        "C_0060_0049",
+        "C_0060_0050",
+        "C_0060_0051",
+        "C_0060_0052",
+        "C_0060_0053",
+        "C_0061_0049",
+        "C_0061_0050",
+        "C_0061_0051",
+        "C_0061_0052",
+        "C_0061_0053",
+        "C_0062_0049",
+        "C_0062_0050",
+        "C_0062_0051",
+        "C_0062_0052"
+      ],
+      "n_celdas": 30,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0059_0051",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0039_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 44971
+        },
+        "E": {
+          "archivo": "Z_0039_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 44905
+        },
+        "S": {
+          "archivo": "Z_0039_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 50686
+        },
+        "W": {
+          "archivo": "Z_0039_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 56384
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0040",
+      "pano_id": "OCIcvrdHkNguvO4gRuGgxw",
+      "pano_lat": 28.06952837752664,
+      "pano_lon": -15.4547217917229,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0132_0035",
+        "C_0132_0036",
+        "C_0132_0037",
+        "C_0133_0036",
+        "C_0133_0037",
+        "C_0134_0033",
+        "C_0134_0034",
+        "C_0134_0035",
+        "C_0134_0036",
+        "C_0134_0037",
+        "C_0135_0034",
+        "C_0135_0035",
+        "C_0135_0036",
+        "C_0136_0035"
+      ],
+      "n_celdas": 14,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0134_0035",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0040_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 76606
+        },
+        "E": {
+          "archivo": "Z_0040_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 86604
+        },
+        "S": {
+          "archivo": "Z_0040_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 78048
+        },
+        "W": {
+          "archivo": "Z_0040_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 72788
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0041",
+      "pano_id": "Puu3v3v-8CQMZ6tV5C_RXg",
+      "pano_lat": 28.07028157808017,
+      "pano_lon": -15.45500178753891,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0138_0078",
+        "C_0138_0079",
+        "C_0138_0080",
+        "C_0139_0078",
+        "C_0139_0079",
+        "C_0139_0080",
+        "C_0140_0077",
+        "C_0140_0078",
+        "C_0140_0079",
+        "C_0140_0080",
+        "C_0140_0081",
+        "C_0141_0077",
+        "C_0141_0078",
+        "C_0141_0079",
+        "C_0141_0080",
+        "C_0141_0081",
+        "C_0142_0076",
+        "C_0142_0077",
+        "C_0142_0078",
+        "C_0142_0079",
+        "C_0142_0080",
+        "C_0142_0081",
+        "C_0143_0077",
+        "C_0143_0078",
+        "C_0143_0079",
+        "C_0143_0080",
+        "C_0143_0081",
+        "C_0144_0077",
+        "C_0144_0078",
+        "C_0144_0079",
+        "C_0144_0080",
+        "C_0144_0081",
+        "C_0144_0082",
+        "C_0145_0077"
+      ],
+      "n_celdas": 34,
+      "n_celdas_ruta": 24,
+      "n_celdas_landmark": 30,
+      "celda_centroide": "C_0142_0079",
+      "es_ruta": 1,
+      "es_checkpoint": 7,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0041_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 69081
+        },
+        "E": {
+          "archivo": "Z_0041_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 76841
+        },
+        "S": {
+          "archivo": "Z_0041_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 80577
+        },
+        "W": {
+          "archivo": "Z_0041_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 65303
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0042",
+      "pano_id": "QBgeq13TsSM5c4kxjujFsg",
+      "pano_lat": 28.07055197379115,
+      "pano_lon": -15.455182104368,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0142_0093",
+        "C_0142_0094",
+        "C_0142_0095",
+        "C_0142_0096",
+        "C_0142_0097",
+        "C_0143_0093",
+        "C_0143_0094",
+        "C_0143_0095",
+        "C_0143_0096",
+        "C_0143_0097",
+        "C_0144_0093",
+        "C_0144_0094",
+        "C_0144_0095",
+        "C_0144_0096",
+        "C_0144_0097",
+        "C_0145_0093",
+        "C_0145_0094",
+        "C_0145_0095",
+        "C_0145_0096",
+        "C_0145_0097",
+        "C_0146_0097"
+      ],
+      "n_celdas": 21,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 1,
+      "celda_centroide": "C_0144_0095",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0042_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 73865
+        },
+        "E": {
+          "archivo": "Z_0042_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 74375
+        },
+        "S": {
+          "archivo": "Z_0042_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 75202
+        },
+        "W": {
+          "archivo": "Z_0042_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 95719
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0043",
+      "pano_id": "RMf5zxbdEh0jMQ3AjVY4NQ",
+      "pano_lat": 28.0696077204161,
+      "pano_lon": -15.45476944104288,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0131_0038",
+        "C_0131_0039",
+        "C_0131_0040",
+        "C_0131_0041",
+        "C_0132_0038",
+        "C_0132_0039",
+        "C_0132_0040",
+        "C_0132_0041",
+        "C_0132_0042",
+        "C_0133_0038",
+        "C_0133_0039",
+        "C_0133_0040",
+        "C_0133_0041",
+        "C_0133_0042",
+        "C_0134_0038",
+        "C_0134_0039",
+        "C_0134_0040",
+        "C_0134_0041",
+        "C_0134_0042",
+        "C_0135_0038",
+        "C_0135_0039",
+        "C_0135_0040",
+        "C_0135_0041",
+        "C_0135_0042",
+        "C_0136_0040",
+        "C_0136_0041",
+        "C_0137_0041"
+      ],
+      "n_celdas": 27,
+      "n_celdas_ruta": 10,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0133_0040",
+      "es_ruta": 1,
+      "es_checkpoint": 3,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0043_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 79194
+        },
+        "E": {
+          "archivo": "Z_0043_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 87503
+        },
+        "S": {
+          "archivo": "Z_0043_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 72990
+        },
+        "W": {
+          "archivo": "Z_0043_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 76805
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0044",
+      "pano_id": "RwHTSArK1jytio4802fVHA",
+      "pano_lat": 28.06959657785201,
+      "pano_lon": -15.45467610917886,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0135_0037",
+        "C_0136_0036",
+        "C_0136_0037",
+        "C_0136_0038",
+        "C_0136_0039",
+        "C_0137_0035",
+        "C_0137_0036",
+        "C_0137_0037",
+        "C_0137_0038",
+        "C_0137_0039",
+        "C_0137_0040",
+        "C_0138_0035",
+        "C_0138_0036",
+        "C_0138_0037",
+        "C_0138_0038",
+        "C_0138_0039",
+        "C_0138_0040",
+        "C_0139_0035",
+        "C_0139_0036",
+        "C_0139_0037",
+        "C_0139_0038",
+        "C_0139_0039",
+        "C_0139_0040",
+        "C_0140_0035",
+        "C_0140_0036",
+        "C_0140_0037",
+        "C_0140_0038",
+        "C_0140_0039",
+        "C_0140_0040"
+      ],
+      "n_celdas": 29,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0138_0037",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0044_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 89269
+        },
+        "E": {
+          "archivo": "Z_0044_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 112469
+        },
+        "S": {
+          "archivo": "Z_0044_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 81260
+        },
+        "W": {
+          "archivo": "Z_0044_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 76455
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0045",
+      "pano_id": "TIvNnU9S8jT2fqZOZ5E3vw",
+      "pano_lat": 28.06938703907577,
+      "pano_lon": -15.45450267653782,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0138_0025",
+        "C_0138_0026",
+        "C_0139_0026",
+        "C_0140_0026",
+        "C_0140_0027"
+      ],
+      "n_celdas": 5,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 3,
+      "celda_centroide": "C_0139_0026",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0045_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 91179
+        },
+        "E": {
+          "archivo": "Z_0045_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 80080
+        },
+        "S": {
+          "archivo": "Z_0045_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 72878
+        },
+        "W": {
+          "archivo": "Z_0045_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 73680
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0046",
+      "pano_id": "VgmfGft99-j0NVgdY_DHZw",
+      "pano_lat": 28.0682409623913,
+      "pano_lon": -15.45606429172927,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0038_0005",
+        "C_0038_0006",
+        "C_0038_0007",
+        "C_0038_0008",
+        "C_0039_0003",
+        "C_0039_0004",
+        "C_0039_0005",
+        "C_0039_0006",
+        "C_0039_0007",
+        "C_0039_0008",
+        "C_0040_0001",
+        "C_0040_0002",
+        "C_0040_0003",
+        "C_0040_0004",
+        "C_0040_0005",
+        "C_0040_0006",
+        "C_0040_0007",
+        "C_0040_0008",
+        "C_0041_0000",
+        "C_0041_0001",
+        "C_0041_0002",
+        "C_0041_0003",
+        "C_0041_0004",
+        "C_0041_0005",
+        "C_0041_0006",
+        "C_0041_0007",
+        "C_0041_0008",
+        "C_0041_0009",
+        "C_0042_0000",
+        "C_0042_0001",
+        "C_0042_0002",
+        "C_0042_0003",
+        "C_0042_0004",
+        "C_0042_0005",
+        "C_0042_0006",
+        "C_0042_0007",
+        "C_0042_0008",
+        "C_0042_0009",
+        "C_0043_0000",
+        "C_0043_0001",
+        "C_0043_0002",
+        "C_0043_0003",
+        "C_0043_0004",
+        "C_0043_0005",
+        "C_0043_0006",
+        "C_0043_0007",
+        "C_0043_0008",
+        "C_0043_0009",
+        "C_0043_0010",
+        "C_0044_0000",
+        "C_0044_0001",
+        "C_0044_0002",
+        "C_0044_0003",
+        "C_0044_0004",
+        "C_0044_0005",
+        "C_0044_0006",
+        "C_0044_0007",
+        "C_0044_0008",
+        "C_0045_0001",
+        "C_0045_0002",
+        "C_0045_0003",
+        "C_0045_0004",
+        "C_0045_0005",
+        "C_0046_0002",
+        "C_0046_0003"
+      ],
+      "n_celdas": 65,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 65,
+      "celda_centroide": "C_0042_0005",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0046_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 65985
+        },
+        "E": {
+          "archivo": "Z_0046_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 86859
+        },
+        "S": {
+          "archivo": "Z_0046_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 72697
+        },
+        "W": {
+          "archivo": "Z_0046_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 66042
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0047",
+      "pano_id": "W7LXPiTe-iCA4jU3CZ9-Sg",
+      "pano_lat": 28.06980029925104,
+      "pano_lon": -15.45478794650463,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0136_0048",
+        "C_0136_0049",
+        "C_0136_0050",
+        "C_0137_0048",
+        "C_0137_0049",
+        "C_0137_0050",
+        "C_0137_0051",
+        "C_0138_0048",
+        "C_0138_0049",
+        "C_0138_0050",
+        "C_0138_0051",
+        "C_0139_0048",
+        "C_0139_0049",
+        "C_0139_0050",
+        "C_0139_0051",
+        "C_0139_0052",
+        "C_0140_0047",
+        "C_0140_0048",
+        "C_0140_0049",
+        "C_0140_0050",
+        "C_0140_0051",
+        "C_0140_0052"
+      ],
+      "n_celdas": 22,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0138_0050",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0047_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 83757
+        },
+        "E": {
+          "archivo": "Z_0047_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 100253
+        },
+        "S": {
+          "archivo": "Z_0047_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 79976
+        },
+        "W": {
+          "archivo": "Z_0047_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 82548
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0048",
+      "pano_id": "Wv7mAjCU0Iu7dfnEbazv2A",
+      "pano_lat": 28.06877960776914,
+      "pano_lon": -15.45587172633148,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0064_0023",
+        "C_0064_0024",
+        "C_0064_0025",
+        "C_0064_0026",
+        "C_0064_0027",
+        "C_0064_0028",
+        "C_0065_0024",
+        "C_0065_0025",
+        "C_0065_0026",
+        "C_0065_0027",
+        "C_0065_0028",
+        "C_0066_0024",
+        "C_0066_0025",
+        "C_0066_0026",
+        "C_0066_0027",
+        "C_0066_0028",
+        "C_0067_0024",
+        "C_0067_0025",
+        "C_0067_0026",
+        "C_0067_0027",
+        "C_0068_0025",
+        "C_0069_0025"
+      ],
+      "n_celdas": 22,
+      "n_celdas_ruta": 1,
+      "n_celdas_landmark": 2,
+      "celda_centroide": "C_0066_0026",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0048_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 60359
+        },
+        "E": {
+          "archivo": "Z_0048_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 53892
+        },
+        "S": {
+          "archivo": "Z_0048_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 48548
+        },
+        "W": {
+          "archivo": "Z_0048_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 50634
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0049",
+      "pano_id": "XGb2BlkOBXr5DrNrAqRfnQ",
+      "pano_lat": 28.07072959108595,
+      "pano_lon": -15.45526721183075,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0142_0104",
+        "C_0142_0105",
+        "C_0143_0104",
+        "C_0143_0105",
+        "C_0143_0106",
+        "C_0143_0107",
+        "C_0144_0103",
+        "C_0144_0104",
+        "C_0144_0105",
+        "C_0144_0106",
+        "C_0144_0107",
+        "C_0145_0103",
+        "C_0145_0104",
+        "C_0145_0105",
+        "C_0145_0106",
+        "C_0145_0107",
+        "C_0146_0103",
+        "C_0146_0104",
+        "C_0146_0105",
+        "C_0146_0106",
+        "C_0146_0107",
+        "C_0147_0103",
+        "C_0147_0104",
+        "C_0147_0105",
+        "C_0147_0106",
+        "C_0147_0107"
+      ],
+      "n_celdas": 26,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 7,
+      "celda_centroide": "C_0145_0105",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0049_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 77835
+        },
+        "E": {
+          "archivo": "Z_0049_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 69888
+        },
+        "S": {
+          "archivo": "Z_0049_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 72729
+        },
+        "W": {
+          "archivo": "Z_0049_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 113899
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0050",
+      "pano_id": "XYq6I01ElSC5PPZoVW_qSA",
+      "pano_lat": 28.06922457840996,
+      "pano_lon": -15.45510021529402,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0106_0031",
+        "C_0107_0028",
+        "C_0107_0029",
+        "C_0107_0030",
+        "C_0107_0031",
+        "C_0108_0029",
+        "C_0108_0030",
+        "C_0108_0031",
+        "C_0108_0032",
+        "C_0109_0029",
+        "C_0109_0030",
+        "C_0109_0031",
+        "C_0109_0032",
+        "C_0110_0029",
+        "C_0110_0030",
+        "C_0110_0031",
+        "C_0110_0032",
+        "C_0111_0030",
+        "C_0111_0031"
+      ],
+      "n_celdas": 19,
+      "n_celdas_ruta": 10,
+      "n_celdas_landmark": 3,
+      "celda_centroide": "C_0109_0030",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0050_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 75132
+        },
+        "E": {
+          "archivo": "Z_0050_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 66701
+        },
+        "S": {
+          "archivo": "Z_0050_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 76098
+        },
+        "W": {
+          "archivo": "Z_0050_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 62626
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0051",
+      "pano_id": "_b5EyPCBZPc-IF90e6yr_w",
+      "pano_lat": 28.07025751269911,
+      "pano_lon": -15.45515984412463,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0128_0079",
+        "C_0129_0079",
+        "C_0130_0079",
+        "C_0131_0079",
+        "C_0132_0079",
+        "C_0132_0082",
+        "C_0132_0083",
+        "C_0133_0079",
+        "C_0133_0083",
+        "C_0134_0079",
+        "C_0134_0083",
+        "C_0135_0079",
+        "C_0135_0083",
+        "C_0136_0079",
+        "C_0136_0083",
+        "C_0137_0079",
+        "C_0137_0080"
+      ],
+      "n_celdas": 17,
+      "n_celdas_ruta": 7,
+      "n_celdas_landmark": 10,
+      "celda_centroide": "C_0133_0079",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0051_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 84799
+        },
+        "E": {
+          "archivo": "Z_0051_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 85524
+        },
+        "S": {
+          "archivo": "Z_0051_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 85190
+        },
+        "W": {
+          "archivo": "Z_0051_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 97518
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0052",
+      "pano_id": "brOx4X1pIHNkkJkNBy5m4w",
+      "pano_lat": 28.06951760629218,
+      "pano_lon": -15.45464115444192,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0134_0032",
+        "C_0135_0031",
+        "C_0135_0032",
+        "C_0135_0033",
+        "C_0136_0031",
+        "C_0136_0032",
+        "C_0136_0033",
+        "C_0136_0034",
+        "C_0137_0031",
+        "C_0137_0032",
+        "C_0137_0033",
+        "C_0137_0034",
+        "C_0138_0031",
+        "C_0138_0032",
+        "C_0138_0033",
+        "C_0138_0034",
+        "C_0139_0030",
+        "C_0139_0031",
+        "C_0139_0032",
+        "C_0139_0033",
+        "C_0139_0034",
+        "C_0140_0030",
+        "C_0140_0031",
+        "C_0140_0032",
+        "C_0140_0033",
+        "C_0140_0034"
+      ],
+      "n_celdas": 26,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 4,
+      "celda_centroide": "C_0138_0032",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0052_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 92296
+        },
+        "E": {
+          "archivo": "Z_0052_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 120554
+        },
+        "S": {
+          "archivo": "Z_0052_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 78805
+        },
+        "W": {
+          "archivo": "Z_0052_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 68509
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0053",
+      "pano_id": "dnGhoNGjtkm_lyL8BADByg",
+      "pano_lat": 28.06890173365187,
+      "pano_lon": -15.45545566421798,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0083_0021",
+        "C_0083_0022",
+        "C_0083_0023",
+        "C_0083_0024",
+        "C_0084_0021",
+        "C_0084_0022",
+        "C_0084_0023",
+        "C_0084_0024",
+        "C_0085_0021",
+        "C_0085_0022",
+        "C_0085_0023",
+        "C_0085_0024",
+        "C_0086_0022",
+        "C_0086_0023",
+        "C_0086_0024",
+        "C_0086_0025",
+        "C_0087_0022",
+        "C_0087_0023"
+      ],
+      "n_celdas": 18,
+      "n_celdas_ruta": 9,
+      "n_celdas_landmark": 2,
+      "celda_centroide": "C_0085_0023",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0053_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 59279
+        },
+        "E": {
+          "archivo": "Z_0053_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 76233
+        },
+        "S": {
+          "archivo": "Z_0053_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 77887
+        },
+        "W": {
+          "archivo": "Z_0053_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 60846
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0054",
+      "pano_id": "eeIrBrJlcdmI6aFklI9sZw",
+      "pano_lat": 28.06933089334583,
+      "pano_lon": -15.4564344934948,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0054_0068",
+        "C_0055_0065",
+        "C_0055_0066",
+        "C_0055_0067",
+        "C_0055_0068",
+        "C_0056_0064",
+        "C_0056_0065",
+        "C_0056_0066",
+        "C_0056_0067",
+        "C_0056_0068",
+        "C_0057_0064",
+        "C_0057_0065",
+        "C_0057_0066",
+        "C_0057_0067",
+        "C_0057_0068",
+        "C_0058_0064",
+        "C_0058_0065",
+        "C_0058_0066",
+        "C_0058_0067",
+        "C_0059_0064"
+      ],
+      "n_celdas": 20,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0056_0066",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0054_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 48737
+        },
+        "E": {
+          "archivo": "Z_0054_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 35863
+        },
+        "S": {
+          "archivo": "Z_0054_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 44493
+        },
+        "W": {
+          "archivo": "Z_0054_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 59374
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0055",
+      "pano_id": "f2dSfw5dzISQRX_gWskPew",
+      "pano_lat": 28.06944912191354,
+      "pano_lon": -15.45462103982666,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0134_0027",
+        "C_0134_0028",
+        "C_0134_0029",
+        "C_0134_0030",
+        "C_0134_0031",
+        "C_0135_0026",
+        "C_0135_0027",
+        "C_0135_0028",
+        "C_0135_0029",
+        "C_0135_0030",
+        "C_0136_0026",
+        "C_0136_0027",
+        "C_0136_0028",
+        "C_0136_0029",
+        "C_0136_0030",
+        "C_0137_0026",
+        "C_0137_0027",
+        "C_0137_0028",
+        "C_0137_0029",
+        "C_0137_0030",
+        "C_0138_0027",
+        "C_0138_0028",
+        "C_0138_0029",
+        "C_0138_0030",
+        "C_0139_0027",
+        "C_0139_0028",
+        "C_0139_0029",
+        "C_0140_0028",
+        "C_0140_0029"
+      ],
+      "n_celdas": 29,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 26,
+      "celda_centroide": "C_0137_0028",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0055_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 80654
+        },
+        "E": {
+          "archivo": "Z_0055_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 65233
+        },
+        "S": {
+          "archivo": "Z_0055_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 70586
+        },
+        "W": {
+          "archivo": "Z_0055_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 93431
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0056",
+      "pano_id": "ffwgTccDndaQ_QxiLft5yg",
+      "pano_lat": 28.06816022238883,
+      "pano_lon": -15.45613500637411,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0029_0004",
+        "C_0030_0002",
+        "C_0030_0003",
+        "C_0030_0004",
+        "C_0030_0005",
+        "C_0031_0001",
+        "C_0031_0002",
+        "C_0031_0003",
+        "C_0031_0004",
+        "C_0031_0005",
+        "C_0032_0000",
+        "C_0032_0001",
+        "C_0032_0002",
+        "C_0032_0003",
+        "C_0032_0004",
+        "C_0032_0005",
+        "C_0032_0006",
+        "C_0033_0000",
+        "C_0033_0001",
+        "C_0033_0002",
+        "C_0033_0003",
+        "C_0033_0004",
+        "C_0033_0005",
+        "C_0033_0006",
+        "C_0034_0000",
+        "C_0034_0001",
+        "C_0034_0002",
+        "C_0034_0003",
+        "C_0034_0004",
+        "C_0034_0005",
+        "C_0034_0006",
+        "C_0035_0000",
+        "C_0035_0001",
+        "C_0035_0002",
+        "C_0035_0003",
+        "C_0035_0004",
+        "C_0035_0005",
+        "C_0035_0006",
+        "C_0035_0007",
+        "C_0036_0000",
+        "C_0036_0001",
+        "C_0036_0002",
+        "C_0036_0003",
+        "C_0036_0004",
+        "C_0036_0005",
+        "C_0036_0006",
+        "C_0036_0007",
+        "C_0037_0000",
+        "C_0037_0001",
+        "C_0037_0002",
+        "C_0037_0003",
+        "C_0037_0004",
+        "C_0037_0005",
+        "C_0037_0006",
+        "C_0037_0007",
+        "C_0038_0000",
+        "C_0038_0001",
+        "C_0038_0002",
+        "C_0038_0003",
+        "C_0038_0004",
+        "C_0039_0000",
+        "C_0039_0001",
+        "C_0039_0002",
+        "C_0040_0000"
+      ],
+      "n_celdas": 64,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 64,
+      "celda_centroide": "C_0034_0003",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0056_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 63804
+        },
+        "E": {
+          "archivo": "Z_0056_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 80392
+        },
+        "S": {
+          "archivo": "Z_0056_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 71350
+        },
+        "W": {
+          "archivo": "Z_0056_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 65492
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0057",
+      "pano_id": "gCe45sfq1y9Te-xgQzHY8A",
+      "pano_lat": 28.06929188281929,
+      "pano_lon": -15.45502744490476,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0111_0032",
+        "C_0112_0030",
+        "C_0112_0031",
+        "C_0112_0032",
+        "C_0112_0041",
+        "C_0112_0042",
+        "C_0112_0043",
+        "C_0112_0044",
+        "C_0113_0030",
+        "C_0113_0031",
+        "C_0113_0032",
+        "C_0113_0033",
+        "C_0113_0035",
+        "C_0113_0036",
+        "C_0113_0037",
+        "C_0113_0038",
+        "C_0113_0039",
+        "C_0113_0040",
+        "C_0113_0041",
+        "C_0113_0042",
+        "C_0114_0030",
+        "C_0114_0031",
+        "C_0114_0032",
+        "C_0114_0033",
+        "C_0114_0035",
+        "C_0114_0036",
+        "C_0114_0037",
+        "C_0114_0038",
+        "C_0115_0031",
+        "C_0115_0032",
+        "C_0115_0033",
+        "C_0115_0035",
+        "C_0116_0031",
+        "C_0116_0032"
+      ],
+      "n_celdas": 34,
+      "n_celdas_ruta": 8,
+      "n_celdas_landmark": 14,
+      "celda_centroide": "C_0113_0035",
+      "es_ruta": 1,
+      "es_checkpoint": 2,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0057_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 48552
+        },
+        "E": {
+          "archivo": "Z_0057_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 69861
+        },
+        "S": {
+          "archivo": "Z_0057_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 68229
+        },
+        "W": {
+          "archivo": "Z_0057_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 74664
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0058",
+      "pano_id": "iCMQcNxfB_O4gda8kzRlbg",
+      "pano_lat": 28.07011090406231,
+      "pano_lon": -15.45474619747053,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0146_0065",
+        "C_0147_0064",
+        "C_0147_0065",
+        "C_0148_0063",
+        "C_0148_0064",
+        "C_0148_0065",
+        "C_0148_0066",
+        "C_0149_0062",
+        "C_0149_0063",
+        "C_0149_0064",
+        "C_0149_0065",
+        "C_0149_0066",
+        "C_0149_0067",
+        "C_0150_0063",
+        "C_0150_0064",
+        "C_0150_0065",
+        "C_0150_0066",
+        "C_0151_0064",
+        "C_0151_0065"
+      ],
+      "n_celdas": 19,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0149_0065",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0058_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 75253
+        },
+        "E": {
+          "archivo": "Z_0058_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 68964
+        },
+        "S": {
+          "archivo": "Z_0058_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 81629
+        },
+        "W": {
+          "archivo": "Z_0058_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 68182
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0059",
+      "pano_id": "joWc8Y0uv2ggqOeri9FKlw",
+      "pano_lat": 28.06946901284821,
+      "pano_lon": -15.45657163194854,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0051_0075",
+        "C_0051_0076",
+        "C_0051_0077",
+        "C_0052_0073",
+        "C_0052_0074",
+        "C_0052_0075",
+        "C_0052_0076",
+        "C_0052_0077",
+        "C_0053_0074",
+        "C_0053_0075",
+        "C_0053_0076",
+        "C_0053_0077",
+        "C_0053_0078",
+        "C_0054_0074",
+        "C_0054_0075",
+        "C_0054_0076",
+        "C_0054_0077",
+        "C_0054_0078",
+        "C_0055_0074",
+        "C_0055_0075",
+        "C_0055_0076",
+        "C_0055_0077",
+        "C_0055_0078",
+        "C_0056_0074"
+      ],
+      "n_celdas": 24,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0053_0076",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0059_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 51822
+        },
+        "E": {
+          "archivo": "Z_0059_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 41448
+        },
+        "S": {
+          "archivo": "Z_0059_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 57182
+        },
+        "W": {
+          "archivo": "Z_0059_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 78364
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0060",
+      "pano_id": "lJsrYKynvdHf9kTtluScUA",
+      "pano_lat": 28.06905012613386,
+      "pano_lon": -15.45615565755901,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0058_0043",
+        "C_0058_0044",
+        "C_0058_0045",
+        "C_0058_0046",
+        "C_0058_0047",
+        "C_0059_0043",
+        "C_0059_0044",
+        "C_0059_0045",
+        "C_0059_0046",
+        "C_0059_0047",
+        "C_0059_0048",
+        "C_0060_0043",
+        "C_0060_0044",
+        "C_0060_0045",
+        "C_0060_0046",
+        "C_0060_0047",
+        "C_0060_0048",
+        "C_0061_0044",
+        "C_0061_0045",
+        "C_0061_0046",
+        "C_0061_0047",
+        "C_0061_0048",
+        "C_0062_0044",
+        "C_0062_0045",
+        "C_0062_0046",
+        "C_0062_0047",
+        "C_0062_0048",
+        "C_0063_0044",
+        "C_0063_0045",
+        "C_0063_0046",
+        "C_0063_0047"
+      ],
+      "n_celdas": 31,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0060_0046",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0060_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 53132
+        },
+        "E": {
+          "archivo": "Z_0060_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 58174
+        },
+        "S": {
+          "archivo": "Z_0060_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 44160
+        },
+        "W": {
+          "archivo": "Z_0060_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 53860
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0061",
+      "pano_id": "lZMmcvz2Y7shvbHtSNnQqg",
+      "pano_lat": 28.06970671457671,
+      "pano_lon": -15.45482871216645,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0132_0043",
+        "C_0132_0044",
+        "C_0132_0045",
+        "C_0132_0046",
+        "C_0132_0047",
+        "C_0132_0048",
+        "C_0133_0043",
+        "C_0133_0044",
+        "C_0133_0045",
+        "C_0133_0046",
+        "C_0133_0047",
+        "C_0133_0048",
+        "C_0134_0043",
+        "C_0134_0044",
+        "C_0134_0045",
+        "C_0134_0046",
+        "C_0134_0047",
+        "C_0134_0048",
+        "C_0135_0044",
+        "C_0135_0045",
+        "C_0135_0046",
+        "C_0135_0047",
+        "C_0135_0048",
+        "C_0136_0047"
+      ],
+      "n_celdas": 24,
+      "n_celdas_ruta": 12,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0134_0046",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0061_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 73616
+        },
+        "E": {
+          "archivo": "Z_0061_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 79652
+        },
+        "S": {
+          "archivo": "Z_0061_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 65764
+        },
+        "W": {
+          "archivo": "Z_0061_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 75056
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0062",
+      "pano_id": "mY1u_OOvEyYlozMn7I-C5g",
+      "pano_lat": 28.0697171503212,
+      "pano_lon": -15.45474235334155,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0135_0043",
+        "C_0136_0042",
+        "C_0136_0043",
+        "C_0136_0044",
+        "C_0136_0045",
+        "C_0136_0046",
+        "C_0137_0042",
+        "C_0137_0043",
+        "C_0137_0044",
+        "C_0137_0045",
+        "C_0137_0046",
+        "C_0137_0047",
+        "C_0138_0041",
+        "C_0138_0042",
+        "C_0138_0043",
+        "C_0138_0044",
+        "C_0138_0045",
+        "C_0138_0046",
+        "C_0138_0047",
+        "C_0139_0041",
+        "C_0139_0042",
+        "C_0139_0043",
+        "C_0139_0044",
+        "C_0139_0045",
+        "C_0139_0046",
+        "C_0139_0047",
+        "C_0140_0041",
+        "C_0140_0042",
+        "C_0140_0043",
+        "C_0140_0044",
+        "C_0140_0045",
+        "C_0140_0046"
+      ],
+      "n_celdas": 32,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0138_0044",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0062_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 79187
+        },
+        "E": {
+          "archivo": "Z_0062_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 100366
+        },
+        "S": {
+          "archivo": "Z_0062_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 83925
+        },
+        "W": {
+          "archivo": "Z_0062_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 79975
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0063",
+      "pano_id": "nWyetcaBuFs2IZslPaNOoQ",
+      "pano_lat": 28.0693580894207,
+      "pano_lon": -15.45457660888477,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0135_0025",
+        "C_0136_0025",
+        "C_0137_0025"
+      ],
+      "n_celdas": 3,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 3,
+      "celda_centroide": "C_0136_0025",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0063_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 63945
+        },
+        "E": {
+          "archivo": "Z_0063_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 49233
+        },
+        "S": {
+          "archivo": "Z_0063_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 66479
+        },
+        "W": {
+          "archivo": "Z_0063_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 66597
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0064",
+      "pano_id": "oPeletBIzUBfwW4pq6eHQw",
+      "pano_lat": 28.06862946687237,
+      "pano_lon": -15.45572323477531,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0064_0015",
+        "C_0064_0016",
+        "C_0064_0017",
+        "C_0065_0013",
+        "C_0065_0014",
+        "C_0065_0015",
+        "C_0065_0016",
+        "C_0065_0017",
+        "C_0066_0011",
+        "C_0066_0012",
+        "C_0066_0013",
+        "C_0066_0014",
+        "C_0066_0015",
+        "C_0066_0016",
+        "C_0066_0017",
+        "C_0067_0011",
+        "C_0067_0012",
+        "C_0067_0013",
+        "C_0067_0014",
+        "C_0067_0015",
+        "C_0067_0016",
+        "C_0067_0017",
+        "C_0068_0011",
+        "C_0068_0012",
+        "C_0068_0013",
+        "C_0068_0014",
+        "C_0068_0015",
+        "C_0068_0016",
+        "C_0068_0017",
+        "C_0069_0012",
+        "C_0069_0013",
+        "C_0069_0014",
+        "C_0069_0015",
+        "C_0069_0016",
+        "C_0070_0012",
+        "C_0070_0013",
+        "C_0070_0014",
+        "C_0070_0015",
+        "C_0071_0013",
+        "C_0071_0014"
+      ],
+      "n_celdas": 40,
+      "n_celdas_ruta": 13,
+      "n_celdas_landmark": 6,
+      "celda_centroide": "C_0067_0014",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0064_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 80334
+        },
+        "E": {
+          "archivo": "Z_0064_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 92700
+        },
+        "S": {
+          "archivo": "Z_0064_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 71774
+        },
+        "W": {
+          "archivo": "Z_0064_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 70252
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0065",
+      "pano_id": "oQjQr4Thj_fZYuWJy-lwvw",
+      "pano_lat": 28.06978369626627,
+      "pano_lon": -15.45487493114109,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0132_0049",
+        "C_0132_0050",
+        "C_0132_0051",
+        "C_0132_0052",
+        "C_0132_0053",
+        "C_0133_0049",
+        "C_0133_0050",
+        "C_0133_0051",
+        "C_0133_0052",
+        "C_0133_0053",
+        "C_0134_0049",
+        "C_0134_0050",
+        "C_0135_0049",
+        "C_0135_0050",
+        "C_0136_0051"
+      ],
+      "n_celdas": 15,
+      "n_celdas_ruta": 10,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0133_0051",
+      "es_ruta": 1,
+      "es_checkpoint": 4,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0065_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 75598
+        },
+        "E": {
+          "archivo": "Z_0065_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 77074
+        },
+        "S": {
+          "archivo": "Z_0065_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 63444
+        },
+        "W": {
+          "archivo": "Z_0065_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 110050
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0066",
+      "pano_id": "oxdS-2iZN4seO7p6kbL35A",
+      "pano_lat": 28.06960453556314,
+      "pano_lon": -15.45670635672779,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0051_0083"
+      ],
+      "n_celdas": 1,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0051_0083",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0066_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 53935
+        },
+        "E": {
+          "archivo": "Z_0066_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 40445
+        },
+        "S": {
+          "archivo": "Z_0066_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 45283
+        },
+        "W": {
+          "archivo": "Z_0066_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 40359
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0067",
+      "pano_id": "pk0JWnFpjF1aRHj1nfwAlA",
+      "pano_lat": 28.06819764154521,
+      "pano_lon": -15.45587807365548,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0045_0000",
+        "C_0046_0000",
+        "C_0046_0001",
+        "C_0047_0000",
+        "C_0047_0001",
+        "C_0047_0002",
+        "C_0048_0001",
+        "C_0048_0002",
+        "C_0049_0001"
+      ],
+      "n_celdas": 9,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 9,
+      "celda_centroide": "C_0047_0001",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0067_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 92288
+        },
+        "E": {
+          "archivo": "Z_0067_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 78016
+        },
+        "S": {
+          "archivo": "Z_0067_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 71494
+        },
+        "W": {
+          "archivo": "Z_0067_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 115544
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0068",
+      "pano_id": "pqxA9synRLO2pgpFjuHC-g",
+      "pano_lat": 28.0689539304628,
+      "pano_lon": -15.4553954094951,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0087_0024",
+        "C_0087_0025",
+        "C_0088_0023",
+        "C_0088_0024",
+        "C_0088_0025",
+        "C_0089_0023",
+        "C_0089_0024",
+        "C_0089_0025",
+        "C_0090_0023",
+        "C_0090_0024",
+        "C_0090_0025",
+        "C_0090_0026",
+        "C_0091_0024"
+      ],
+      "n_celdas": 13,
+      "n_celdas_ruta": 8,
+      "n_celdas_landmark": 2,
+      "celda_centroide": "C_0089_0024",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0068_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 55331
+        },
+        "E": {
+          "archivo": "Z_0068_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 78692
+        },
+        "S": {
+          "archivo": "Z_0068_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 74902
+        },
+        "W": {
+          "archivo": "Z_0068_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 75253
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0069",
+      "pano_id": "qs1OB-EDMnTyp7RrP5tLBQ",
+      "pano_lat": 28.06908976981801,
+      "pano_lon": -15.4552452197723,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0096_0027",
+        "C_0096_0028",
+        "C_0097_0025",
+        "C_0097_0026",
+        "C_0097_0027",
+        "C_0097_0028",
+        "C_0098_0025",
+        "C_0098_0026",
+        "C_0098_0027",
+        "C_0098_0028",
+        "C_0099_0026",
+        "C_0099_0027",
+        "C_0099_0028",
+        "C_0099_0029",
+        "C_0100_0026",
+        "C_0100_0027",
+        "C_0100_0028",
+        "C_0100_0029",
+        "C_0101_0026",
+        "C_0101_0027",
+        "C_0101_0028",
+        "C_0101_0029"
+      ],
+      "n_celdas": 22,
+      "n_celdas_ruta": 10,
+      "n_celdas_landmark": 8,
+      "celda_centroide": "C_0099_0027",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0069_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 57765
+        },
+        "E": {
+          "archivo": "Z_0069_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 71278
+        },
+        "S": {
+          "archivo": "Z_0069_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 69103
+        },
+        "W": {
+          "archivo": "Z_0069_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 66068
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0070",
+      "pano_id": "rgTklWqGRPrLbm3KjHdiuQ",
+      "pano_lat": 28.06935546778735,
+      "pano_lon": -15.45495825048426,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0113_0043",
+        "C_0113_0044",
+        "C_0114_0039",
+        "C_0114_0040",
+        "C_0114_0041",
+        "C_0114_0042",
+        "C_0114_0043",
+        "C_0114_0044",
+        "C_0115_0036",
+        "C_0115_0037",
+        "C_0115_0038",
+        "C_0115_0039",
+        "C_0115_0040",
+        "C_0115_0041",
+        "C_0115_0042",
+        "C_0115_0043",
+        "C_0115_0044",
+        "C_0115_0045",
+        "C_0116_0033",
+        "C_0116_0035",
+        "C_0116_0036",
+        "C_0116_0037",
+        "C_0116_0038",
+        "C_0116_0039",
+        "C_0116_0040",
+        "C_0116_0041",
+        "C_0116_0042",
+        "C_0116_0043",
+        "C_0116_0044",
+        "C_0116_0045",
+        "C_0117_0032",
+        "C_0117_0033",
+        "C_0117_0034",
+        "C_0117_0035",
+        "C_0117_0036",
+        "C_0117_0037",
+        "C_0117_0038",
+        "C_0117_0039",
+        "C_0117_0040",
+        "C_0117_0041",
+        "C_0117_0042",
+        "C_0117_0043",
+        "C_0117_0044",
+        "C_0117_0045",
+        "C_0118_0032",
+        "C_0118_0033",
+        "C_0118_0034",
+        "C_0118_0035",
+        "C_0118_0036",
+        "C_0119_0033",
+        "C_0119_0034",
+        "C_0120_0033",
+        "C_0120_0034",
+        "C_0120_0035",
+        "C_0121_0033"
+      ],
+      "n_celdas": 55,
+      "n_celdas_ruta": 8,
+      "n_celdas_landmark": 32,
+      "celda_centroide": "C_0116_0039",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0070_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 53676
+        },
+        "E": {
+          "archivo": "Z_0070_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 81820
+        },
+        "S": {
+          "archivo": "Z_0070_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 78692
+        },
+        "W": {
+          "archivo": "Z_0070_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 54183
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0071",
+      "pano_id": "sok9l-JtFSLZe44_awYkrQ",
+      "pano_lat": 28.0708357574037,
+      "pano_lon": -15.4554126634418,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0137_0116"
+      ],
+      "n_celdas": 1,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0137_0116",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0071_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 84539
+        },
+        "E": {
+          "archivo": "Z_0071_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 81743
+        },
+        "S": {
+          "archivo": "Z_0071_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 91492
+        },
+        "W": {
+          "archivo": "Z_0071_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 57920
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0072",
+      "pano_id": "vnV_NZOAlAsxBGG9fI-T8Q",
+      "pano_lat": 28.06942245460035,
+      "pano_lon": -15.45488521195917,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0121_0034",
+        "C_0121_0035",
+        "C_0122_0034",
+        "C_0122_0035",
+        "C_0123_0034",
+        "C_0123_0035",
+        "C_0123_0036",
+        "C_0124_0034",
+        "C_0124_0035",
+        "C_0124_0036",
+        "C_0125_0035",
+        "C_0125_0036"
+      ],
+      "n_celdas": 12,
+      "n_celdas_ruta": 9,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0123_0035",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0072_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 51163
+        },
+        "E": {
+          "archivo": "Z_0072_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 76170
+        },
+        "S": {
+          "archivo": "Z_0072_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 84663
+        },
+        "W": {
+          "archivo": "Z_0072_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 65937
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0073",
+      "pano_id": "wJLfsKhPbjs_cCKncBfWKw",
+      "pano_lat": 28.07015353935914,
+      "pano_lon": -15.45482915915841,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0144_0068",
+        "C_0144_0069",
+        "C_0144_0070",
+        "C_0145_0066",
+        "C_0145_0067",
+        "C_0145_0068",
+        "C_0145_0069",
+        "C_0145_0070",
+        "C_0145_0071",
+        "C_0146_0066",
+        "C_0146_0067",
+        "C_0146_0068",
+        "C_0146_0069",
+        "C_0146_0070",
+        "C_0146_0071",
+        "C_0147_0066",
+        "C_0147_0067",
+        "C_0147_0068",
+        "C_0147_0069",
+        "C_0147_0070",
+        "C_0148_0067",
+        "C_0148_0068",
+        "C_0148_0069"
+      ],
+      "n_celdas": 23,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 1,
+      "celda_centroide": "C_0146_0068",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0073_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 75486
+        },
+        "E": {
+          "archivo": "Z_0073_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 70121
+        },
+        "S": {
+          "archivo": "Z_0073_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 82117
+        },
+        "W": {
+          "archivo": "Z_0073_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 69647
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0074",
+      "pano_id": "wXh0Z_VvYNKLxs5IJX8IYg",
+      "pano_lat": 28.07046817966546,
+      "pano_lon": -15.45513910365949,
+      "date": "2022-11",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0141_0088",
+        "C_0141_0089",
+        "C_0141_0090",
+        "C_0142_0088",
+        "C_0142_0089",
+        "C_0142_0090",
+        "C_0142_0091",
+        "C_0142_0092",
+        "C_0143_0088",
+        "C_0143_0089",
+        "C_0143_0090",
+        "C_0143_0091",
+        "C_0143_0092",
+        "C_0144_0088",
+        "C_0144_0089",
+        "C_0144_0090",
+        "C_0144_0091",
+        "C_0144_0092",
+        "C_0145_0091",
+        "C_0145_0092"
+      ],
+      "n_celdas": 20,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0143_0090",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0074_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 63029
+        },
+        "E": {
+          "archivo": "Z_0074_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 70151
+        },
+        "S": {
+          "archivo": "Z_0074_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 72890
+        },
+        "W": {
+          "archivo": "Z_0074_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 79583
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0075",
+      "pano_id": "wwFn-hvBLdGEs-DlDqNcGQ",
+      "pano_lat": 28.06986167148591,
+      "pano_lon": -15.45492159712022,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0132_0054",
+        "C_0132_0055",
+        "C_0132_0056",
+        "C_0132_0057",
+        "C_0132_0058",
+        "C_0133_0054",
+        "C_0133_0055",
+        "C_0133_0056",
+        "C_0133_0057",
+        "C_0133_0058"
+      ],
+      "n_celdas": 10,
+      "n_celdas_ruta": 10,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0132_0056",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0075_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 76894
+        },
+        "E": {
+          "archivo": "Z_0075_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 79282
+        },
+        "S": {
+          "archivo": "Z_0075_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 87473
+        },
+        "W": {
+          "archivo": "Z_0075_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 109181
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0076",
+      "pano_id": "x5gu63anBXFC_-1VOT46cQ",
+      "pano_lat": 28.07056937381119,
+      "pano_lon": -15.45537869194215,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0130_0102",
+        "C_0130_0103",
+        "C_0131_0099",
+        "C_0131_0100",
+        "C_0131_0101",
+        "C_0131_0102",
+        "C_0131_0103",
+        "C_0132_0099",
+        "C_0132_0100",
+        "C_0132_0101",
+        "C_0132_0102",
+        "C_0132_0103",
+        "C_0133_0099",
+        "C_0133_0100",
+        "C_0133_0101",
+        "C_0133_0102",
+        "C_0133_0103",
+        "C_0134_0099",
+        "C_0134_0100",
+        "C_0134_0101",
+        "C_0134_0102",
+        "C_0134_0103",
+        "C_0135_0099",
+        "C_0135_0100",
+        "C_0135_0101",
+        "C_0135_0102",
+        "C_0136_0099",
+        "C_0136_0100"
+      ],
+      "n_celdas": 28,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 26,
+      "celda_centroide": "C_0133_0101",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0076_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 74165
+        },
+        "E": {
+          "archivo": "Z_0076_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 85663
+        },
+        "S": {
+          "archivo": "Z_0076_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 75292
+        },
+        "W": {
+          "archivo": "Z_0076_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 68832
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0077",
+      "pano_id": "xBAPeelV4GRAx8qajn-NkA",
+      "pano_lat": 28.07001867158705,
+      "pano_lon": -15.45501564430397,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0132_0064",
+        "C_0132_0065",
+        "C_0132_0066",
+        "C_0132_0067",
+        "C_0132_0068",
+        "C_0133_0064",
+        "C_0133_0065",
+        "C_0133_0066",
+        "C_0133_0067",
+        "C_0133_0068"
+      ],
+      "n_celdas": 10,
+      "n_celdas_ruta": 10,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0132_0066",
+      "es_ruta": 1,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0077_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 91162
+        },
+        "E": {
+          "archivo": "Z_0077_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 95209
+        },
+        "S": {
+          "archivo": "Z_0077_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 98269
+        },
+        "W": {
+          "archivo": "Z_0077_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 114472
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0078",
+      "pano_id": "xLrqLaiI5kcLUjoYFvNmVA",
+      "pano_lat": 28.06898321412157,
+      "pano_lon": -15.45608923405963,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0058_0038",
+        "C_0058_0039",
+        "C_0058_0040",
+        "C_0058_0041",
+        "C_0058_0042",
+        "C_0059_0038",
+        "C_0059_0039",
+        "C_0059_0040",
+        "C_0059_0041",
+        "C_0059_0042",
+        "C_0060_0038",
+        "C_0060_0039",
+        "C_0060_0040",
+        "C_0060_0041",
+        "C_0060_0042",
+        "C_0061_0039",
+        "C_0061_0040",
+        "C_0061_0041",
+        "C_0061_0042",
+        "C_0061_0043",
+        "C_0062_0039",
+        "C_0062_0040",
+        "C_0062_0041",
+        "C_0062_0042",
+        "C_0062_0043",
+        "C_0063_0039",
+        "C_0063_0040",
+        "C_0063_0041",
+        "C_0063_0042",
+        "C_0063_0043",
+        "C_0064_0039",
+        "C_0064_0040"
+      ],
+      "n_celdas": 32,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 4,
+      "celda_centroide": "C_0061_0040",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0078_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 55625
+        },
+        "E": {
+          "archivo": "Z_0078_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 52335
+        },
+        "S": {
+          "archivo": "Z_0078_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 46675
+        },
+        "W": {
+          "archivo": "Z_0078_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 59604
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0079",
+      "pano_id": "yRN6LSQbgDi14nENJVL0fg",
+      "pano_lat": 28.06953708663532,
+      "pano_lon": -15.45663930722274,
+      "date": "2026-02",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0050_0081",
+        "C_0050_0082",
+        "C_0051_0080",
+        "C_0051_0081",
+        "C_0051_0082",
+        "C_0052_0079",
+        "C_0052_0080",
+        "C_0052_0081",
+        "C_0052_0082",
+        "C_0052_0083",
+        "C_0053_0079",
+        "C_0053_0080",
+        "C_0053_0081",
+        "C_0053_0082",
+        "C_0053_0083",
+        "C_0054_0079",
+        "C_0054_0080",
+        "C_0054_0081"
+      ],
+      "n_celdas": 18,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0052_0081",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0079_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 51264
+        },
+        "E": {
+          "archivo": "Z_0079_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 44164
+        },
+        "S": {
+          "archivo": "Z_0079_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 61727
+        },
+        "W": {
+          "archivo": "Z_0079_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 44658
+        }
+      }
+    },
+    {
+      "zona_id": "Z_0080",
+      "pano_id": "yVdreF6e3dkxLGP8wA-lqg",
+      "pano_lat": 28.07041401285609,
+      "pano_lon": -15.45526506626395,
+      "date": "2025-06",
+      "copyright": "© Google",
+      "celdas": [
+        "C_0131_0091",
+        "C_0131_0092",
+        "C_0131_0093",
+        "C_0132_0089",
+        "C_0132_0090",
+        "C_0132_0091",
+        "C_0132_0092",
+        "C_0132_0093",
+        "C_0133_0089",
+        "C_0133_0090",
+        "C_0133_0091",
+        "C_0133_0092",
+        "C_0133_0093",
+        "C_0134_0089",
+        "C_0134_0090",
+        "C_0134_0091",
+        "C_0134_0092",
+        "C_0134_0093",
+        "C_0135_0089",
+        "C_0135_0090",
+        "C_0135_0091",
+        "C_0135_0092",
+        "C_0135_0093",
+        "C_0136_0089",
+        "C_0136_0090",
+        "C_0136_0091",
+        "C_0136_0092",
+        "C_0136_0093"
+      ],
+      "n_celdas": 28,
+      "n_celdas_ruta": 0,
+      "n_celdas_landmark": 0,
+      "celda_centroide": "C_0134_0091",
+      "es_ruta": 0,
+      "es_checkpoint": null,
+      "fotos": {
+        "N": {
+          "archivo": "Z_0080_N.jpg",
+          "estado": "OK",
+          "tam_bytes": 75616
+        },
+        "E": {
+          "archivo": "Z_0080_E.jpg",
+          "estado": "OK",
+          "tam_bytes": 76552
+        },
+        "S": {
+          "archivo": "Z_0080_S.jpg",
+          "estado": "OK",
+          "tam_bytes": 94462
+        },
+        "W": {
+          "archivo": "Z_0080_W.jpg",
+          "estado": "OK",
+          "tam_bytes": 81109
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "sesion_id": "a8910e22",
+  "timestamp_inicio": "2026-04-30T19:01:13+00:00",
+  "timestamp_ultimo": "2026-04-30T19:01:13+00:00",
+  "situacion": "localizando",
+  "turno": 4,
+  "tramo_actual": 2,
+  "checkpoints_superados": [
+    "CP1"
+  ],
+  "candidatos_waypoint": [
+    "C_0112_0032"
+  ],
+  "waypoint_confirmado": "C_0112_0032",
+  "hitos_confirmados": [
+    {
+      "nombre": "el edificio de Ingenieria Industrial",
+      "sector": "derecha",
+      "turno": 2
+    },
+    {
+      "nombre": "la rotonda",
+      "sector": "izquierda",
+      "turno": 4
+    }
+  ],
+  "hitos_descartados": [
+    {
+      "nombre": "la escalera lateral",
+      "turno": 4
+    }
+  ],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Comenzamos la navegacion. Cruza la calzada unos 20 metros."
+    },
+    {
+      "turno": 1,
+      "rol": "sistema",
+      "texto": "Pareces estar parado. Que ves a tu derecha?"
+    },
+    {
+      "turno": 2,
+      "rol": "usuario",
+      "texto": "Veo un edificio grande y unas palmeras"
+    },
+    {
+      "turno": 3,
+      "rol": "sistema",
+      "texto": "La escalera lateral la tienes delante o a tu izquierda?"
+    },
+    {
+      "turno": 4,
+      "rol": "usuario",
+      "texto": "No veo ninguna escalera"
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP1",
+      "turno": 1
+    },
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "localizando",
+      "turno": 1
+    },
+    {
+      "tipo": "hito_confirmado",
+      "nombre": "el edificio de Ingenieria Industrial",
+      "sector": "derecha",
+      "turno": 2
+    },
+    {
+      "tipo": "candidatos_actualizados",
+      "n": 3,
+      "candidatos": [
+        "C_0109_0031",
+        "C_0112_0032",
+        "C_0115_0033"
+      ],
+      "turno": 2
+    },
+    {
+      "tipo": "hito_descartado",
+      "nombre": "la escalera lateral",
+      "turno": 4
+    },
+    {
+      "tipo": "hito_confirmado",
+      "nombre": "la rotonda",
+      "sector": "izquierda",
+      "turno": 4
+    },
+    {
+      "tipo": "candidatos_actualizados",
+      "n": 1,
+      "candidatos": [
+        "C_0112_0032"
+      ],
+      "turno": 4
+    },
+    {
+      "tipo": "waypoint_confirmado",
+      "id": "C_0112_0032",
+      "turno": 4
+    }
+  ]
+}

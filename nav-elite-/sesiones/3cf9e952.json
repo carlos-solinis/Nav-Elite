@@ -1,0 +1,113 @@
+{
+  "sesion_id": "3cf9e952",
+  "timestamp_inicio": "2026-06-01T15:53:17+00:00",
+  "timestamp_ultimo": "2026-06-01T16:02:12+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [
+    "CP1",
+    "CP2",
+    "CP3",
+    "CP4",
+    "CP5"
+  ],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>11 m</strong> de la ruta (zona Z_0044, 29 celdas, similitud 100%). La ruta está hacia el <strong>oeste</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "✅ <strong>Reorientación completada.</strong> Estás de vuelta en la ruta. Ahora continúas en el tramo 5 de 9."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>23 m</strong> de la ruta (zona Z_0036, 27 celdas, similitud 100%). La ruta está hacia el <strong>este</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "✅ <strong>Reorientación completada.</strong> Estás de vuelta en la ruta."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>40 m</strong> de la ruta (zona Z_0009, 24 celdas, similitud 93%). La ruta está hacia el <strong>oeste</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "✅ <strong>Reorientación completada.</strong> Estás de vuelta en la ruta. Ahora continúas en el tramo 6 de 9."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP1",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP2",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP3",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP4",
+      "turno": 0
+    },
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    },
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP5",
+      "turno": 0
+    }
+  ]
+}

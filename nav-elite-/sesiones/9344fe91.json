@@ -1,0 +1,36 @@
+{
+  "sesion_id": "9344fe91",
+  "timestamp_inicio": "2026-05-11T16:11:30+00:00",
+  "timestamp_ultimo": "2026-05-11T16:17:21+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "<strong>➊</strong> Desde donde estás verás la rotonda delante, el pabellón a tu izquierda, la vegetación junto a la autopista delante<br><br><strong>➋</strong> Cruza la calzada unos 20 metros: la rotonda empieza delante y va quedando a tu derecha; el pabellón empieza a tu izquierda y queda detrás; el parking del pabellón se mantiene detrás<br><br><strong>➌</strong> Habrás llegado cuando veas la rotonda a tu derecha, el pabellón detrás, el edificio de Ingeniería Industrial a tu izquierda"
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estas a <strong>95 m</strong> de la ruta (casilla C_0085_0084, similitud 79%). La ruta esta hacia el <strong>este</strong>. Aqui tienes una panoramica 360 de tu posicion actual:<br><br>TU ENTORNO:<br>• Norte: Un edificio azul con ventanas blancas y un tejado plano, con una fachada blanca en la parte inferior.<br>• Este: Un edificio blanco circular con muchas ventanas.<br>• Sur: Un aparcamiento con varios coches y una palmera grande.<br>• Oeste: Un edificio blanco con tejado de tejas y un campanario.<br><br>PARA VOLVER A LA RUTA:<br>Gira hacia el este (95 m). Puedes guiarte por el edificio blanco circular con muchas ventanas que verás en esa dirección."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estas a <strong>12 m</strong> de la ruta (casilla C_0061_0011, similitud 77%). La ruta esta hacia el <strong>norte</strong>. Aqui tienes una panoramica 360 de tu posicion actual:<br><br>TU ENTORNO:<br>• Norte: Un scooter aparcado en una plaza de parking.<br>• Este: Varios coches aparcados en línea en una plaza de parking.<br>• Sur: Un aparcamiento con varios coches en fila.<br>• Oeste: Un aparcamiento con varios coches en línea y dos personas paseando.<br><br>PARA VOLVER A LA RUTA:<br>Gira hacia el norte (12 m). Un scooter aparcado en una plaza de parking y un coche blanco."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estas a <strong>17 m</strong> de la ruta (casilla C_0118_0025, similitud 100%). La ruta esta hacia el <strong>norte</strong>. Aqui tienes una panoramica 360 de tu posicion actual:<br><br>TU ENTORNO:<br>• Norte: Un edificio blanco con grandes ventanales y una fachada de piedra.<br>• Este: Un terraplén con árboles y arbustos, y un coche blanco en la carretera.<br>• Sur: Un paisaje con palmeras y coches estacionados en la carretera.<br>• Oeste: No se puede ver en las fotos proporcionadas.<br><br>PARA VOLVER A LA RUTA:<br>Gira hacia el norte (17 m). Un poste de madera y un edificio blanco con grandes ventanales."
+    }
+  ],
+  "eventos": []
+}

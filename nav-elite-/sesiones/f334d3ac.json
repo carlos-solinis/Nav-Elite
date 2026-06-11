@@ -1,0 +1,111 @@
+{
+  "sesion_id": "f334d3ac",
+  "timestamp_inicio": "2026-06-01T14:18:05+00:00",
+  "timestamp_ultimo": "2026-06-01T14:22:48+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [
+    "checkpoint_1",
+    "checkpoint_2",
+    "checkpoint_3",
+    "checkpoint_4",
+    "checkpoint_5",
+    "checkpoint_6",
+    "checkpoint_7",
+    "checkpoint_8"
+  ],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_1",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_2",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_3",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_4",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_5",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_6",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_7",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_8",
+      "turno": 0
+    }
+  ]
+}

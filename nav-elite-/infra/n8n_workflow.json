@@ -1,0 +1,403 @@
+{
+  "name": "Nav Elite - Sistema de Navegacion",
+  "active": false,
+  "settings": { "executionOrder": "v1" },
+  "nodes": [
+
+    {
+      "id": "wh-001",
+      "name": "Webhook Nav Elite",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "nav-elite",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "nav-elite-main"
+    },
+
+    {
+      "id": "sw-001",
+      "name": "Router Evento",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3,
+      "position": [460, 300],
+      "parameters": {
+        "mode": "rules",
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": { "caseSensitive": false, "leftValue": "", "typeValidation": "loose" },
+                "conditions": [{ "id": "r1", "leftValue": "={{ $json.body.event_type }}", "rightValue": "iniciar_navegacion", "operator": { "type": "string", "operation": "equals" } }],
+                "combinator": "and"
+              },
+              "renameOutput": true, "outputKey": "Iniciar"
+            },
+            {
+              "conditions": {
+                "options": { "caseSensitive": false, "leftValue": "", "typeValidation": "loose" },
+                "conditions": [{ "id": "r2", "leftValue": "={{ $json.body.event_type }}", "rightValue": "input_usuario", "operator": { "type": "string", "operation": "equals" } }],
+                "combinator": "and"
+              },
+              "renameOutput": true, "outputKey": "Input Usuario"
+            },
+            {
+              "conditions": {
+                "options": { "caseSensitive": false, "leftValue": "", "typeValidation": "loose" },
+                "conditions": [{ "id": "r3", "leftValue": "={{ $json.body.event_type }}", "rightValue": "checkpoint_superado", "operator": { "type": "string", "operation": "equals" } }],
+                "combinator": "and"
+              },
+              "renameOutput": true, "outputKey": "Checkpoint"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+
+    {
+      "id": "cd-001",
+      "name": "Prep Instruccion",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [680, 100],
+      "parameters": {
+        "jsCode": "const body = $json.body;\nconst tramo = body.event_type === 'checkpoint_superado'\n  ? (body.tramo_siguiente || 1)\n  : 1;\n\nreturn [{\n  json: {\n    event_type: body.event_type,\n    sesion_id:  body.sesion_id || null,\n    tramo,\n    cypher: `MATCH (t:Tramo {indice: ${tramo}})-[:TIENE_INSTRUCCION]->(i:Instruccion) RETURN i.parte1 AS parte1, i.parte2 AS parte2, i.parte3 AS parte3, i.origen AS origen, i.destino AS destino, t.distancia_m AS distancia_m, t.tiempo_s AS tiempo_s`\n  }\n}];"
+      }
+    },
+
+    {
+      "id": "ht-001",
+      "name": "Neo4j Instruccion",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [900, 100],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.NEO4J_URI }}/db/{{ $env.NEO4J_DB }}/tx/commit",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Content-Type",  "value": "application/json" },
+            { "name": "Authorization", "value": "=Basic {{ $env.NEO4J_AUTH }}" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "string",
+        "body": "={{ JSON.stringify({ statements: [{ statement: $('Prep Instruccion').first().json.cypher }] }) }}",
+        "options": {}
+      }
+    },
+
+    {
+      "id": "cd-002",
+      "name": "Formatear Instruccion",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1120, 100],
+      "parameters": {
+        "jsCode": "const results = $json.results[0];\nconst prev = $('Prep Instruccion').first().json;\n\nif (!results || results.data.length === 0) {\n  return [{ json: { ok: false, error: 'Sin instruccion para tramo ' + prev.tramo } }];\n}\n\nconst cols = results.columns;\nconst row  = results.data[0].row;\nconst d    = {};\ncols.forEach((c, i) => { d[c] = row[i]; });\n\nreturn [{ json: {\n  ok:          true,\n  accion:      'instruccion',\n  sesion_id:   prev.sesion_id,\n  tramo:       prev.tramo,\n  parte1:      d.parte1,\n  parte2:      d.parte2,\n  parte3:      d.parte3,\n  origen:      d.origen,\n  destino:     d.destino,\n  distancia_m: d.distancia_m,\n  tiempo_s:    d.tiempo_s\n} }];"
+      }
+    },
+
+    {
+      "id": "rw-001",
+      "name": "Respond Instruccion",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [1340, 100],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": { "responseCode": 200 }
+      }
+    },
+
+    {
+      "id": "cd-003",
+      "name": "Prep Extraccion LLM",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [680, 500],
+      "parameters": {
+        "jsCode": "const body = $json.body;\nconst ctx  = body.contexto || {};\n\nconst yaConfirmados = (ctx.hitos_confirmados || []).map(h => `${h.nombre} al ${h.sector}`);\nconst yaDescartados = (ctx.hitos_descartados  || []).map(h => h.nombre);\n\nconst hitosValidos = [\n  'el edificio de Ingeniería Industrial', 'el pabellón', 'el parking del pabellón',\n  'la rotonda', 'la escalera lateral', 'el cartel de Entrada Principal',\n  'el cartel de Entrada Lateral', 'el cartel de Información',\n  'las palmeras laterales', 'las palmeras de la entrada',\n  'la mediana ajardinada', 'la vegetación junto a la autopista',\n  'la vegetación de la entrada', 'la vegetación',\n  'el paso de peatones', 'la entrada principal', 'el edificio'\n];\n\nconst systemPrompt = `Eres un asistente de localización del Campus EITE (Las Palmas de Gran Canaria).\nEl usuario describe lo que ve a su alrededor mientras camina por el campus.\n\nHITOS VÁLIDOS (usa EXACTAMENTE estos nombres):\n${hitosValidos.map(h => '- ' + h).join('\\n')}\n\nDIRECCIONES VÁLIDAS: delante, derecha, izquierda, detras\n\n${yaConfirmados.length ? 'Ya confirmados previos: ' + yaConfirmados.join(', ') : ''}\n${yaDescartados.length ? 'Ya descartados (no los ve): ' + yaDescartados.join(', ') : ''}\n\nTAREA: extrae los hitos mencionados y su dirección.\nSi el usuario dice que NO ve algo, ponlo en hitos_descartados.\n\nResponde ÚNICAMENTE con JSON válido sin texto adicional:\n{\"hitos\": [{\"nombre\": \"...\", \"sector\": \"...\"}], \"hitos_descartados\": [\"nombre\"]}`;\n\nreturn [{ json: {\n  sesion_id: body.sesion_id,\n  contexto:  ctx,\n  model:     'llama-3.3-70b-versatile',\n  messages:  [\n    { role: 'system', content: systemPrompt },\n    { role: 'user',   content: body.texto }\n  ]\n} }];"
+      }
+    },
+
+    {
+      "id": "ht-002",
+      "name": "Groq Extraer Hitos",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [900, 500],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.groq.com/openai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Content-Type",  "value": "application/json" },
+            { "name": "Authorization", "value": "=Bearer {{ $env.GROQ_API_KEY }}" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "string",
+        "body": "={{ JSON.stringify({ model: $json.model, messages: $json.messages, temperature: 0.1, max_tokens: 400, response_format: { type: 'json_object' } }) }}",
+        "options": {}
+      }
+    },
+
+    {
+      "id": "cd-004",
+      "name": "Parsear Hitos y Cypher",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1120, 500],
+      "parameters": {
+        "jsCode": "const llmText = $json.choices[0].message.content.trim();\nconst prevLLM = $('Prep Extraccion LLM').first().json;\nconst ctx     = prevLLM.contexto || {};\n\nlet extracted;\ntry {\n  extracted = JSON.parse(llmText);\n} catch(e) {\n  const m = llmText.match(/\\{[\\s\\S]*\\}/);\n  extracted = m ? JSON.parse(m[0]) : { hitos: [], hitos_descartados: [] };\n}\n\nconst hitosNuevos   = extracted.hitos || [];\nconst descartados   = extracted.hitos_descartados || [];\nconst todosHitos    = [...(ctx.hitos_confirmados || []), ...hitosNuevos];\n\n// Construir Cypher de fingerprinting\nlet cypher;\nif (todosHitos.length === 0) {\n  cypher = 'MATCH (cp:PuntoCamino) RETURN cp.id AS id, cp.numero_ruta AS num ORDER BY num LIMIT 5';\n} else {\n  const matchLines = todosHitos.map((h, i) =>\n    `MATCH (cp)-[r${i}:VE]->(h${i}:Hito {nombre: \"${h.nombre}\"})`\n  ).join('\\n');\n  const whereLines = todosHitos.map((h, i) =>\n    `r${i}.sector = \"${h.sector}\" AND r${i}.sector IN [\"delante\", \"derecha\", \"izquierda\"]`\n  ).join(' AND ');\n  cypher = `MATCH (cp:PuntoCamino)\\n${matchLines}\\nWHERE ${whereLines}\\nRETURN cp.id AS id, cp.numero_ruta AS num\\nORDER BY num`;\n}\n\nreturn [{ json: {\n  sesion_id:           prevLLM.sesion_id,\n  hitos_nuevos:        hitosNuevos,\n  hitos_descartados:   descartados,\n  todos_hitos:         todosHitos,\n  statements:          [{ statement: cypher }]\n} }];"
+      }
+    },
+
+    {
+      "id": "ht-003",
+      "name": "Neo4j Fingerprint",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [1340, 500],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.NEO4J_URI }}/db/{{ $env.NEO4J_DB }}/tx/commit",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Content-Type",  "value": "application/json" },
+            { "name": "Authorization", "value": "=Basic {{ $env.NEO4J_AUTH }}" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "string",
+        "body": "={{ JSON.stringify({ statements: $('Parsear Hitos y Cypher').first().json.statements }) }}",
+        "options": {}
+      }
+    },
+
+    {
+      "id": "cd-005",
+      "name": "Evaluar Candidatos",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1560, 500],
+      "parameters": {
+        "jsCode": "const results = $json.results[0];\nconst prev    = $('Parsear Hitos y Cypher').first().json;\n\nconst candidatos = results && results.data.length > 0\n  ? results.data.map(d => ({ id: d.row[0], num: d.row[1] }))\n  : [];\n\nreturn [{ json: {\n  sesion_id:          prev.sesion_id,\n  n_candidatos:       candidatos.length,\n  candidatos:         candidatos.map(c => c.id),\n  waypoint_id:        candidatos.length === 1 ? candidatos[0].id : null,\n  todos_hitos:        prev.todos_hitos,\n  hitos_descartados:  prev.hitos_descartados\n} }];"
+      }
+    },
+
+    {
+      "id": "if-001",
+      "name": "IF Un Candidato",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [1780, 500],
+      "parameters": {
+        "conditions": {
+          "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict" },
+          "conditions": [{ "id": "c1", "leftValue": "={{ $json.n_candidatos }}", "rightValue": 1, "operator": { "type": "number", "operation": "equals" } }],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+
+    {
+      "id": "rw-002",
+      "name": "Respond Localizado",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [2000, 300],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: true, accion: 'localizado', sesion_id: $json.sesion_id, waypoint_id: $json.waypoint_id, hitos_confirmados: $json.todos_hitos, mensaje: 'Localización confirmada. Te encuentras en el punto ' + $json.waypoint_id + '.' }) }}",
+        "options": { "responseCode": 200 }
+      }
+    },
+
+    {
+      "id": "if-002",
+      "name": "IF Cero Candidatos",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [2000, 700],
+      "parameters": {
+        "conditions": {
+          "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict" },
+          "conditions": [{ "id": "c2", "leftValue": "={{ $json.n_candidatos }}", "rightValue": 0, "operator": { "type": "number", "operation": "equals" } }],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+
+    {
+      "id": "rw-003",
+      "name": "Respond Fuera Ruta",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [2220, 600],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: true, accion: 'fuera_de_ruta', sesion_id: $json.sesion_id, mensaje: 'No encuentro tu posición en la ruta. Vuelve sobre tus pasos. ¿Antes de perderte, qué tenías delante?' }) }}",
+        "options": { "responseCode": 200 }
+      }
+    },
+
+    {
+      "id": "cd-006",
+      "name": "Prep Discriminante",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [2220, 900],
+      "parameters": {
+        "jsCode": "const data = $json;\nconst yaConfirmados = (data.todos_hitos || []).map(h => h.nombre);\n\nconst cypher = `\nMATCH (cp:PuntoCamino)-[r:VE]->(h:Hito)\nWHERE cp.id IN $candidatos\n  AND r.sector IN ['delante', 'derecha', 'izquierda']\n  AND NOT h.nombre IN $yaConfirmados\nWITH h, collect(DISTINCT r.sector) AS sectores, count(DISTINCT cp) AS nPuntos\nWHERE size(sectores) > 1\nRETURN h.nombre AS hito, sectores, nPuntos\nORDER BY size(sectores) DESC, nPuntos DESC\nLIMIT 1\n`.trim();\n\nreturn [{ json: {\n  sesion_id:      data.sesion_id,\n  candidatos:     data.candidatos,\n  todos_hitos:    data.todos_hitos,\n  n_candidatos:   data.n_candidatos,\n  statements: [{\n    statement:  cypher,\n    parameters: { candidatos: data.candidatos, yaConfirmados }\n  }]\n} }];"
+      }
+    },
+
+    {
+      "id": "ht-004",
+      "name": "Neo4j Discriminante",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [2440, 900],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.NEO4J_URI }}/db/{{ $env.NEO4J_DB }}/tx/commit",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Content-Type",  "value": "application/json" },
+            { "name": "Authorization", "value": "=Basic {{ $env.NEO4J_AUTH }}" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "string",
+        "body": "={{ JSON.stringify({ statements: $('Prep Discriminante').first().json.statements }) }}",
+        "options": {}
+      }
+    },
+
+    {
+      "id": "cd-007",
+      "name": "Prep Pregunta LLM",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [2660, 900],
+      "parameters": {
+        "jsCode": "const neo4j   = $json.results[0];\nconst prev    = $('Prep Discriminante').first().json;\n\nlet hitoDiff = null;\nif (neo4j && neo4j.data.length > 0) {\n  const cols = neo4j.columns;\n  const row  = neo4j.data[0].row;\n  hitoDiff = {\n    nombre:   row[cols.indexOf('hito')],\n    sectores: row[cols.indexOf('sectores')]\n  };\n}\n\nconst nCandidatos = prev.n_candidatos;\nconst nombre      = hitoDiff ? `\"${hitoDiff.nombre}\"` : 'un elemento visible del campus';\nconst sectores    = hitoDiff ? hitoDiff.sectores.join(' o ') : 'delante o a un lado';\n\nconst systemPrompt = `Eres un asistente de navegación del Campus EITE.\nHay ${nCandidatos} posibles posiciones donde puede estar el usuario.\nEl elemento que mejor diferencia esas posiciones es ${nombre} — en unas aparece ${sectores}.\nFormula UNA sola pregunta directa y concisa (máximo 15 palabras) preguntando al usuario en qué dirección ve ese elemento.\nResponde SOLO con la pregunta, sin comillas ni explicaciones.`;\n\nreturn [{ json: {\n  sesion_id:      prev.sesion_id,\n  n_candidatos:   nCandidatos,\n  candidatos:     prev.candidatos,\n  todos_hitos:    prev.todos_hitos,\n  hito_discriminante: hitoDiff,\n  model:    'llama-3.3-70b-versatile',\n  messages: [\n    { role: 'system', content: systemPrompt },\n    { role: 'user',   content: 'Formula la pregunta.' }\n  ]\n} }];"
+      }
+    },
+
+    {
+      "id": "ht-005",
+      "name": "Groq Formular Pregunta",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [2880, 900],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.groq.com/openai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Content-Type",  "value": "application/json" },
+            { "name": "Authorization", "value": "=Bearer {{ $env.GROQ_API_KEY }}" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "string",
+        "body": "={{ JSON.stringify({ model: $json.model, messages: $json.messages, temperature: 0.4, max_tokens: 80 }) }}",
+        "options": {}
+      }
+    },
+
+    {
+      "id": "rw-004",
+      "name": "Respond Pregunta",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [3100, 900],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: true, accion: 'pregunta', sesion_id: $('Prep Pregunta LLM').first().json.sesion_id, pregunta: $json.choices[0].message.content.trim(), hito_discriminante: $('Prep Pregunta LLM').first().json.hito_discriminante, n_candidatos: $('Prep Pregunta LLM').first().json.n_candidatos, candidatos: $('Prep Pregunta LLM').first().json.candidatos, hitos_confirmados: $('Prep Pregunta LLM').first().json.todos_hitos }) }}",
+        "options": { "responseCode": 200 }
+      }
+    }
+
+  ],
+
+  "connections": {
+    "Webhook Nav Elite": {
+      "main": [[{ "node": "Router Evento", "type": "main", "index": 0 }]]
+    },
+    "Router Evento": {
+      "main": [
+        [{ "node": "Prep Instruccion",    "type": "main", "index": 0 }],
+        [{ "node": "Prep Extraccion LLM", "type": "main", "index": 0 }],
+        [{ "node": "Prep Instruccion",    "type": "main", "index": 0 }]
+      ]
+    },
+    "Prep Instruccion": {
+      "main": [[{ "node": "Neo4j Instruccion", "type": "main", "index": 0 }]]
+    },
+    "Neo4j Instruccion": {
+      "main": [[{ "node": "Formatear Instruccion", "type": "main", "index": 0 }]]
+    },
+    "Formatear Instruccion": {
+      "main": [[{ "node": "Respond Instruccion", "type": "main", "index": 0 }]]
+    },
+    "Prep Extraccion LLM": {
+      "main": [[{ "node": "Groq Extraer Hitos", "type": "main", "index": 0 }]]
+    },
+    "Groq Extraer Hitos": {
+      "main": [[{ "node": "Parsear Hitos y Cypher", "type": "main", "index": 0 }]]
+    },
+    "Parsear Hitos y Cypher": {
+      "main": [[{ "node": "Neo4j Fingerprint", "type": "main", "index": 0 }]]
+    },
+    "Neo4j Fingerprint": {
+      "main": [[{ "node": "Evaluar Candidatos", "type": "main", "index": 0 }]]
+    },
+    "Evaluar Candidatos": {
+      "main": [[{ "node": "IF Un Candidato", "type": "main", "index": 0 }]]
+    },
+    "IF Un Candidato": {
+      "main": [
+        [{ "node": "Respond Localizado",  "type": "main", "index": 0 }],
+        [{ "node": "IF Cero Candidatos",  "type": "main", "index": 0 }]
+      ]
+    },
+    "IF Cero Candidatos": {
+      "main": [
+        [{ "node": "Respond Fuera Ruta", "type": "main", "index": 0 }],
+        [{ "node": "Prep Discriminante",  "type": "main", "index": 0 }]
+      ]
+    },
+    "Prep Discriminante": {
+      "main": [[{ "node": "Neo4j Discriminante", "type": "main", "index": 0 }]]
+    },
+    "Neo4j Discriminante": {
+      "main": [[{ "node": "Prep Pregunta LLM", "type": "main", "index": 0 }]]
+    },
+    "Prep Pregunta LLM": {
+      "main": [[{ "node": "Groq Formular Pregunta", "type": "main", "index": 0 }]]
+    },
+    "Groq Formular Pregunta": {
+      "main": [[{ "node": "Respond Pregunta", "type": "main", "index": 0 }]]
+    }
+  },
+
+  "pinData": {},
+  "tags": [{ "name": "nav-elite" }]
+}

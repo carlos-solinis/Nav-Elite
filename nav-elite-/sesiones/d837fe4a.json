@@ -1,0 +1,70 @@
+{
+  "sesion_id": "d837fe4a",
+  "timestamp_inicio": "2026-05-11T15:51:58+00:00",
+  "timestamp_ultimo": "2026-05-11T15:56:41+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [
+    "checkpoint_1",
+    "checkpoint_2"
+  ],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "<strong>➊</strong> Desde donde estás verás la rotonda delante, el pabellón a tu izquierda, la vegetación junto a la autopista delante<br><br><strong>➋</strong> Cruza la calzada unos 20 metros: la rotonda empieza delante y va quedando a tu derecha; el pabellón empieza a tu izquierda y queda detrás; el parking del pabellón se mantiene detrás<br><br><strong>➌</strong> Habrás llegado cuando veas la rotonda a tu derecha, el pabellón detrás, el edificio de Ingeniería Industrial a tu izquierda"
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estas a <strong>12 m</strong> de la ruta (casilla C_0061_0011, similitud 77%). La ruta esta hacia el <strong>norte</strong>. Aqui tienes una panoramica 360 de tu posicion actual:<br><br>TU ENTORNO:<br>• Norte: Un scooter aparcado junto a un vehículo blanco.<br>• Este: Varios vehículos aparcados en línea junto a una zona ajardinada.<br>• Sur: Múltiples vehículos aparcados en línea en batería.<br>• Oeste: Vehículos aparcados en línea junto a un muro.<br><br>PARA VOLVER A LA RUTA:<br>Gira hacia el norte (12 m). Un poste de luz y un contenedor de basura verde."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "<strong>➊</strong> Desde donde estás verás la rotonda a tu derecha, el edificio de Ingeniería Industrial a tu izquierda, la vegetación junto a la autopista delante<br><br><strong>➋</strong> Camina por la acera unos 50 metros: la rotonda lo pierdes de vista antes de llegar; el pabellón lo pierdes de vista antes de llegar; el edificio de Ingeniería Industrial se mantiene a tu izquierda<br><br><strong>➌</strong> Habrás llegado cuando veas la escalera lateral delante, el edificio de Ingeniería Industrial a tu izquierda, el cartel de Entrada Lateral delante"
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estas a <strong>17 m</strong> de la ruta (casilla C_0118_0025, similitud 100%). La ruta esta hacia el <strong>norte</strong>. Aqui tienes una panoramica 360 de tu posicion actual:<br><br>TU ENTORNO:<br>• Norte: Un edificio blanco con grandes ventanales y una fachada de piedra.<br>• Este: Un terraplén con árboles y vehículos en la carretera.<br>• Sur: Un paisaje con palmeras y vehículos en la carretera.<br>• Oeste: No disponible.<br><br>PARA VOLVER A LA RUTA:<br>Gira hacia el norte (17 m). Un poste de señalización y un edificio blanco con grandes ventanales."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Te localicé en zona de ruta (casilla <strong>C_0133_0042</strong>, similitud 100%). Retoma la instrucción del tramo actual."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "<strong>➊</strong> Desde donde estás verás la escalera lateral delante, el edificio de Ingeniería Industrial a tu izquierda, el cartel de Entrada Lateral delante<br><br><strong>➋</strong> Camina por la acera unos 40 metros: la escalera lateral empieza delante y va quedando a tu izquierda; el edificio de Ingeniería Industrial empieza a tu izquierda y pasa a estar delante; el cartel de Entrada Lateral empieza delante y queda atrás al avanzar<br><br><strong>➌</strong> Habrás llegado cuando veas la escalera lateral a tu izquierda, el edificio de Ingeniería Industrial delante, las palmeras de la entrada delante"
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estas a <strong>78 m</strong> de la ruta (casilla C_0093_0074, similitud 100%). La ruta esta hacia el <strong>este</strong>. Aqui tienes una panoramica 360 de tu posicion actual:<br><br>TU ENTORNO:<br>• Norte: Un cartel de tráfico triangular con un símbolo de giro a la izquierda.<br>• Este: Un edificio blanco con ventanas y una fachada curva.<br>• Sur: Un edificio con una fachada gris y negra, con un aparcamiento y contenedores de basura.<br>• Oeste: Un aparcamiento con coches y una pared de piedra con palmeras al fondo.<br><br>PARA VOLVER A LA RUTA:<br>Gira hacia el este (78 m). Puedes guiarte por el edificio blanco con fachada curva que verás a tu derecha y la serie de bolardos que bordean la acera."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estas a <strong>8 m</strong> de la ruta (casilla C_0136_0073, similitud 100%). La ruta esta hacia el <strong>oeste</strong>. Aqui tienes una panoramica 360 de tu posicion actual:<br><br>TU ENTORNO:<br>• Norte: Un automóvil gris oscuro estacionado en la acera de enfrente.<br>• Este: Un automóvil rojo con la capota negra estacionado en la acera de enfrente.<br>• Sur: Una serie de bolsas de basura blanca apiladas en la acera de enfrente, junto a una hilera de palmeras.<br>• Oeste: Un edificio blanco con un patio interior y un letrero vertical.<br><br>PARA VOLVER A LA RUTA:<br>Gira hacia el oeste (8 m). Puedes guiarte por el edificio blanco con un patio interior y un letrero vertical."
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_1",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_2",
+      "turno": 0
+    }
+  ]
+}

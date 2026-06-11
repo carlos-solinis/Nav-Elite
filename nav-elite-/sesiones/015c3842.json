@@ -1,0 +1,56 @@
+{
+  "sesion_id": "015c3842",
+  "timestamp_inicio": "2026-05-31T20:02:05+00:00",
+  "timestamp_ultimo": "2026-05-31T20:05:33+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [
+    "checkpoint_1",
+    "checkpoint_2",
+    "checkpoint_3"
+  ],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_1",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_2",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_3",
+      "turno": 0
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "sesion_id": "b6c8256b",
+  "timestamp_inicio": "2026-06-01T14:46:17+00:00",
+  "timestamp_ultimo": "2026-06-01T14:53:07+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [
+    "CP1",
+    "CP2",
+    "CP3",
+    "CP4",
+    "CP5",
+    "CP6",
+    "CP7",
+    "CP8"
+  ],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "🟢 <strong>Saltaste 1 checkpoint(s).</strong> Ahora estás en el tramo 2 de 9 (zona <code>Z_0024</code>, similitud 100%). Aquí tienes la instrucción desde tu posición actual."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "🟢 <strong>Saltaste 3 checkpoint(s).</strong> Ahora estás en el tramo 5 de 9 (zona <code>Z_0043</code>, similitud 100%). Aquí tienes la instrucción desde tu posición actual."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "🟢 <strong>Saltaste 2 checkpoint(s).</strong> Ahora estás en el tramo 7 de 9 (zona <code>Z_0013</code>, similitud 100%). Aquí tienes la instrucción desde tu posición actual."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>23 m</strong> de la ruta (zona Z_0074, 20 celdas, similitud 100%). La ruta está hacia el <strong>entre el sur y el este</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "✅ <strong>Reorientación completada.</strong> Estás de vuelta en la ruta. Ahora continúas en el tramo 9 de 9."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": ""
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Has llegado a tu destino. ¡Enhorabuena!"
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP1",
+      "turno": 0
+    },
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP2",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP3",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP4",
+      "turno": 0
+    },
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP5",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP6",
+      "turno": 0
+    },
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP7",
+      "turno": 0
+    },
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "CP8",
+      "turno": 0
+    }
+  ]
+}

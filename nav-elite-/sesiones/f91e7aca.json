@@ -1,0 +1,26 @@
+{
+  "sesion_id": "f91e7aca",
+  "timestamp_inicio": "2026-05-07T09:16:26+00:00",
+  "timestamp_ultimo": "2026-05-07T09:18:11+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "<strong>➊</strong> Desde donde estás verás la rotonda delante, el pabellón a tu izquierda, la vegetación junto a la autopista delante<br><br><strong>➋</strong> Cruza la calzada unos 20 metros: la rotonda empieza delante y va quedando a tu derecha; el pabellón empieza a tu izquierda y queda detrás; el parking del pabellón se mantiene detrás<br><br><strong>➌</strong> Habrás llegado cuando veas la rotonda a tu derecha, el pabellón detrás, el edificio de Ingeniería Industrial a tu izquierda"
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estas a <strong>6 m</strong> de la ruta (casilla C_0070_0015, similitud 100%). La ruta esta hacia el <strong>oeste</strong>. Aqui tienes una panoramica 360 de tu posicion actual:"
+    }
+  ],
+  "eventos": []
+}

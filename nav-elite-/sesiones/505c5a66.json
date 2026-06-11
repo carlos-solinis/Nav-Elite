@@ -1,0 +1,34 @@
+{
+  "sesion_id": "505c5a66",
+  "timestamp_inicio": "2026-05-27T22:27:59+00:00",
+  "timestamp_ultimo": "2026-05-27T22:28:24+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [
+    "checkpoint_1"
+  ],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "<strong>➊</strong> Desde donde estás verás la rotonda delante, el pabellón a tu izquierda, la vegetación junto a la autopista delante<br><br><strong>➋</strong> Cruza la calzada unos 20 metros: la rotonda empieza delante y va quedando a tu derecha; el pabellón empieza a tu izquierda y queda detrás; el parking del pabellón se mantiene detrás<br><br><strong>➌</strong> Habrás llegado cuando veas la rotonda a tu derecha, el pabellón detrás, el edificio de Ingeniería Industrial a tu izquierda"
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "<strong>➊</strong> Desde donde estás verás la rotonda a tu derecha, el edificio de Ingeniería Industrial a tu izquierda, la vegetación junto a la autopista delante<br><br><strong>➋</strong> Camina por la acera unos 50 metros: la rotonda lo pierdes de vista antes de llegar; el pabellón lo pierdes de vista antes de llegar; el edificio de Ingeniería Industrial se mantiene a tu izquierda<br><br><strong>➌</strong> Habrás llegado cuando veas la escalera lateral delante, el edificio de Ingeniería Industrial a tu izquierda, el cartel de Entrada Lateral delante"
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_1",
+      "turno": 0
+    }
+  ]
+}

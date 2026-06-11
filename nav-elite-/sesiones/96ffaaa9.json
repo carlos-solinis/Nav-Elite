@@ -1,0 +1,54 @@
+{
+  "sesion_id": "96ffaaa9",
+  "timestamp_inicio": "2026-05-27T15:49:54+00:00",
+  "timestamp_ultimo": "2026-05-27T16:02:52+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [
+    "checkpoint_1"
+  ],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "<strong>➊</strong> Desde donde estás verás la rotonda delante, el pabellón a tu izquierda, la vegetación junto a la autopista delante<br><br><strong>➋</strong> Cruza la calzada unos 20 metros: la rotonda empieza delante y va quedando a tu derecha; el pabellón empieza a tu izquierda y queda detrás; el parking del pabellón se mantiene detrás<br><br><strong>➌</strong> Habrás llegado cuando veas la rotonda a tu derecha, el pabellón detrás, el edificio de Ingeniería Industrial a tu izquierda"
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>17 m</strong> de la ruta (casilla C_0112_0041, similitud 100%). La ruta está hacia el <strong>entre el este y el sur</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "<strong>➊</strong> Desde donde estás verás la rotonda a tu derecha, el edificio de Ingeniería Industrial a tu izquierda, la vegetación junto a la autopista delante<br><br><strong>➋</strong> Camina por la acera unos 50 metros: la rotonda lo pierdes de vista antes de llegar; el pabellón lo pierdes de vista antes de llegar; el edificio de Ingeniería Industrial se mantiene a tu izquierda<br><br><strong>➌</strong> Habrás llegado cuando veas la escalera lateral delante, el edificio de Ingeniería Industrial a tu izquierda, el cartel de Entrada Lateral delante"
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>10 m</strong> de la ruta (casilla C_0067_0012, similitud 87%). La ruta está hacia el <strong>norte</strong>. Mira el panel para ver dónde reengancharte y qué encontrarás al llegar."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Te localicé en zona de ruta (casilla <strong>C_0132_0074</strong>, similitud 100%). Retoma la instrucción del tramo actual."
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "checkpoint_superado",
+      "checkpoint": "checkpoint_1",
+      "turno": 0
+    },
+    {
+      "tipo": "cambio_situacion",
+      "situacion": "en_ruta",
+      "turno": 0
+    }
+  ]
+}

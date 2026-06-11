@@ -1,0 +1,121 @@
+{
+  "sesion_id": "0b02615e",
+  "timestamp_inicio": "2026-05-06T21:05:32+00:00",
+  "timestamp_ultimo": "2026-05-06T21:10:33+00:00",
+  "situacion": "en_ruta",
+  "turno": 0,
+  "tramo_actual": 1,
+  "checkpoints_superados": [],
+  "candidatos_waypoint": [],
+  "waypoint_confirmado": null,
+  "hitos_confirmados": [],
+  "hitos_descartados": [],
+  "historial_dialogo": [
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "<strong>➊</strong> Desde donde estás verás la rotonda delante, el pabellón a tu izquierda, la vegetación junto a la autopista delante<br><br><strong>➋</strong> Cruza la calzada unos 20 metros: la rotonda empieza delante y va quedando a tu derecha; el pabellón empieza a tu izquierda y queda detrás; el parking del pabellón se mantiene detrás<br><br><strong>➌</strong> Habrás llegado cuando veas la rotonda a tu derecha, el pabellón detrás, el edificio de Ingeniería Industrial a tu izquierda"
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal de la edificación circular blanca con ventanas rectangulares que se extiende horizontalmente y se curva en su planta."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal de la edificación circular blanca con ventanas rectangulares que se extiende horizontalmente y tiene una ligera curva."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal del edificio circular blanco que tienes enfrente, y fíjate en la entrada principal con grandes ventanales; la ruta correcta está justo detrás de ese edificio."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal del edificio circular blanco con ventanas rectangulares que tiene una entrada con toldo. La ruta correcta está hacia esa dirección, a 94 metros hacia el este."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal del edificio circular blanco con ventanas rectangulares que tiene una entrada con toldo a su izquierda."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal del edificio circular blanco con ventanas rectangulares que tiene una entrada con toldo. La ruta correcta está hacia esa dirección, a 94 metros hacia el este."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal de la edificación circular blanca con ventanas rectangulares en la parte superior. La ruta correcta está justo detrás de esa fachada, a 94 metros hacia el este."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal de un edificio blanco con una forma redondeada y numerosas ventanas que se extiende horizontalmente."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal de la edificación circular blanca con ventanas rectangulares en la parte superior. Fíjate en la entrada principal con un voladizo a modo de marquesina."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal del edificio circular blanco que tienes enfrente, fíjate en la entrada principal con numerosos ventanales, situada en el centro de la imagen."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal del edificio circular blanco con ventanas rectangulares que tiene una entrada con toldo. Mantén esa fachada a tu derecha mientras avanzas."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal de la edificación circular blanca con ventanas rectangulares que se extiende horizontalmente. Fíjate en la entrada principal con un voladizo a modo de marquesina."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal del edificio circular blanco con ventanas rectangulares que tiene una entrada con toldo. Mantén esa fachada a tu derecha mientras avanzas."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal de la edificación circular blanca con ventanas rectangulares en la parte superior. Fíjate en la pared de vidrio en la planta baja, en el centro de la imagen."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal de ese edificio circular que tiene una línea de ventanas en la parte superior. Fíjate en la puerta principal con numerosos cristales de la planta baja que queda a tu derecha."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal de un edificio blanco con ventanas rectangulares que rodea una estructura semicircular. Fíjate en la entrada principal con un voladizo a modo de marquesina."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal de la edificación circular blanca con ventanas rectangulares que se extiende horizontalmente y se curva en su planta."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal del edificio circular blanco que tienes enfrente, fíjate en la entrada principal con numerosos ventanales. La ruta correcta se encuentra justo detrás de ese edificio."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal de un edificio blanco con forma curva que tiene una línea de ventanas en la parte superior."
+    },
+    {
+      "turno": 0,
+      "rol": "sistema",
+      "texto": "Estás a <strong>94 m</strong> de la ruta (casilla C_0085_0084, similitud 89%). Gira hacia el <strong>este</strong>. Para orientarte hacia el este, busca la fachada principal del edificio circular blanco con ventanas rectangulares que tiene una entrada con toldo a su izquierda. Mantén esa fachada a tu frente y avanza hacia ella."
+    }
+  ],
+  "eventos": []
+}
